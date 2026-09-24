@@ -11,7 +11,7 @@ Recommended — the control scripts (background run,
 PID file `.wiki_server.pid`, log `wiki_server.log`):
 
 ```bash
-./server_start.sh     # start on port 8020
+./server_start.sh     # start on port 4747
 ./server_stop.sh      # stop (PID file, then any
                       #   process on the port)
 ./server_restart.sh   # stop + start
@@ -22,10 +22,10 @@ Or run in the foreground:
 ```bash
 /Users/levselector/.venvs/standard/bin/python \
     wiki_server.py
-# open http://localhost:8020
+# open http://localhost:4747
 ```
 
-`server_start.sh` refuses to start if port 8020 is
+`server_start.sh` refuses to start if port 4747 is
 already in use; `server_stop.sh` also cleans up any
 stray process holding the port.
 
@@ -36,7 +36,7 @@ WIKI_ROOT=/path/to/wiki python wiki_server.py
 ```
 
 Requires `flask`, `markdown`, `pyyaml` (all present
-in the `standard` venv). Port: **8020** (constant
+in the `standard` venv). Port: **4747** (constant
 `PORT` in the script).
 
 ## Features

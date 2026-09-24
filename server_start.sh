@@ -1,5 +1,5 @@
 #!/bin/bash
-# Start the wiki server (port 8020) in the background.
+# Start the wiki server (port 4747) in the background.
 # Usage: ./server_start.sh
 
 cd "$(dirname "$0")"
@@ -12,7 +12,7 @@ if [ -z "$PYTHON" ]; then
     echo "No python found in PATH"
     exit 1
 fi
-PORT=8020
+PORT=4747
 PIDFILE=.wiki_server.pid
 LOGFILE=wiki_server.log
 

@@ -20,7 +20,7 @@ Notes on how to create and maintain your own knowledge base wiki (context wiki) 
 
 - [d5_wiki_server.md](d5_wiki_server.md) — local
   Wikipedia-style browsing UI for the wiki
-  (`wiki_server.py`, port 8020): navigation, search,
+  (`wiki_server.py`, port 4747): navigation, search,
   infoboxes, backlinks.
 
 ## Code
@@ -28,7 +28,7 @@ Notes on how to create and maintain your own knowledge base wiki (context wiki) 
 - [wiki_tools.py](wiki_tools.py) — stdlib-only find /
   grep / read module (see d4_wiki_tools.md).
 - [wiki_server.py](wiki_server.py) — local wiki web
-  server on port 8020 (see d5_wiki_server.md).
+  server on port 4747 (see d5_wiki_server.md).
 - `server_start.sh` / `server_stop.sh` /
   `server_restart.sh` — control scripts for the wiki
   server.

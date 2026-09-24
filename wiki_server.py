@@ -9,7 +9,7 @@ listings, page infoboxes from OKF frontmatter, backlinks
 Usage:
     /Users/levselector/.venvs/standard/bin/python \
         wiki_server.py
-    # then open http://localhost:8020
+    # then open http://localhost:4747
 
     # serve a different wiki:
     WIKI_ROOT=/path/to/wiki python wiki_server.py
@@ -35,7 +35,7 @@ DEFAULT_ROOT = Path(__file__).parent / "Context-Wiki-SOX"
 WIKI_ROOT = Path(
     os.environ.get("WIKI_ROOT", DEFAULT_ROOT)
 ).resolve()
-PORT = 8020
+PORT = 4747
 
 SECTION_DIRS = {
     "Concepts": "Wiki/Concepts",
