@@ -14,14 +14,14 @@ companies and other entities outside [[PCAOB]] jurisdiction).
 Key facts:
 - The AICPA Clarity Project restructured GAAS into AU-C sections
   aligned with International Standards on Auditing.
-- [[AU-C 940]] (from SAS No. 130) is the AICPA counterpart to the
-  PCAOB's [[AS 2201]] for an [[Integrated Audit]] of [[ICFR]] when
+- [[AU-C_940]] (from SAS No. 130) is the AICPA counterpart to the
+  PCAOB's [[AS_2201]] for an [[Integrated_Audit]] of [[ICFR]] when
   a non-issuer auditor is engaged to opine on ICFR.
 - The AICPA is one of the five sponsoring organizations of [[COSO]].
 
 ## Related concepts
-[[GAAS]], [[AU-C 940]], [[AS 2201]], [[PCAOB]], [[COSO]],
-[[Integrated Audit]]
+[[GAAS]], [[AU-C_940]], [[AS_2201]], [[PCAOB]], [[COSO]],
+[[Integrated_Audit]]
 
 ## Sources
 [[aicpa_au-c_sections_clarified_auditing_standards]],

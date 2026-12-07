@@ -17,14 +17,14 @@ tags:
 
 This 19-page 2024 [[Deloitte]] advisory paper argues that
 designing a purpose-built operating model is crucial to the
-success of a [[SOX Compliance Program]]. The operating
+success of a [[SOX_Compliance_Program]]. The operating
 model should match the mission and culture of the
 organization and determine ownership and governance of the
 program. Key benefits cited:
 
-- **Governance setting the structure** — [[SOX Section 404]]
+- **Governance setting the structure** — [[SOX_Section_404]]
   requires an annual assessment by the CEO and CFO on the
-  effectiveness of the system of [[Internal Control]]; an
+  effectiveness of the system of [[Internal_Control]]; an
   intentionally designed operating model provides the
   structures and processes to meet that objective.
 - **Resource alignment and accountability** — assign
@@ -37,33 +37,33 @@ program. Key benefits cited:
 ## SOX roles across the three lines
 
 Deloitte maps typical SOX activities to the
-[[Three Lines Model]] (per the IIA's 2020 update):
+[[Three_Lines_Model]] (per the IIA's 2020 update):
 
 - **First line (management/control owners):** identify
   risks of material misstatement and IT risks; select and
   design controls; execute controls; maintain control
   documentation (narratives, flowcharts, risk control
   matrices); lead walkthroughs with internal and
-  [[External Auditor]]s; retain audit evidence; develop
+  [[External_Auditor]]s; retain audit evidence; develop
   remediation plans; certify through quarterly
-  [[SOX Section 302]] sub-certifications; monitor
+  [[SOX_Section_302]] sub-certifications; monitor
   outsourced service providers and evaluate annual
-  [[SOC 1 Report]]s.
+  [[SOC_1_Report]]s.
 - **Second line (SOX function):** perform risk assessment
   at the financial statement level, including fraud risk,
   outsourced service providers, and IT systems; guide the
   first line on risk identification and control design;
   evaluate the severity of deficiencies; monitor and
   report deficiency remediation; report results to the
-  [[Audit Committee]]; run the SOX training program;
+  [[Audit_Committee]]; run the SOX training program;
   assess and report 302 certification results; implement
-  and maintain the [[GRC Platform]].
+  and maintain the [[GRC_Platform]].
 - **Third line (internal audit):** receive the annual
   program scope from the second line; perform control
   testing; identify and report deficiencies with root
-  cause; coordinate with the [[External Auditor]] on
+  cause; coordinate with the [[External_Auditor]] on
   reliance, testing timelines, and samples; report to the
-  [[Audit Committee]]; sit on the SOX Steering Committee.
+  [[Audit_Committee]]; sit on the SOX Steering Committee.
 
 Technology enablement (marked activities) is highlighted as
 an optimization element across all three lines.
@@ -71,7 +71,7 @@ an optimization element across all three lines.
 ## Three operating model options
 
 1. **Option 1 — SOX overseen solely by the third line:**
-   the SOX function sits within [[Internal Audit]]
+   the SOX function sits within [[Internal_Audit]]
    (business process and IT internal audit) under the CAE,
    with first-line activities in the finance and IT
    organizations.
@@ -99,8 +99,8 @@ operational and compliance audits.
   technology-related risks; bring a technical lens to
   identify automation and efficiency opportunities;
   support scoping of key IT systems, automated controls,
-  and key reports — strengthening [[IT General Controls]]
-  and [[IT Application Controls]] coverage.
+  and key reports — strengthening [[IT_General_Controls]]
+  and [[IT_Application_Controls]] coverage.
 - **IT in the third line:** specialist testing of
   technology-risk controls and oversight of IT remediation
   plans.
@@ -115,13 +115,13 @@ continuous improvement.
    transformation, international markets, and domestic
    market workstreams; SOX scoping, certification
    management, analytics, and deficiency management under
-   controllership, with [[IT General Controls]] handled by
+   controllership, with [[IT_General_Controls]] handled by
    a separate technology team.
 2. **CAO internal controls team (40+ FTEs)** — controls
-   automation (including [[Continuous Controls Monitoring]]),
+   automation (including [[Continuous_Controls_Monitoring]]),
    financial integrity reviews of system implementations,
    and business process / IT general internal controls
-   with [[GRC Platform]] ownership and quarterly control
+   with [[GRC_Platform]] ownership and quarterly control
    self-assessments.
 3. **Split CAO/CIO model** — risk & controls directors
    under finance operations advise the first line, while
@@ -136,17 +136,17 @@ continuous improvement.
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]]
-- [[SOX Section 404]]
-- [[SOX Section 302]]
-- [[SOX Compliance Program]]
-- [[Three Lines Model]]
-- [[Internal Audit]]
-- [[Audit Committee]]
-- [[External Auditor]]
-- [[IT General Controls]]
-- [[IT Application Controls]]
-- [[GRC Platform]]
-- [[Continuous Controls Monitoring]]
-- [[SOC 1 Report]]
+- [[Sarbanes-Oxley_Act]]
+- [[SOX_Section_404]]
+- [[SOX_Section_302]]
+- [[SOX_Compliance_Program]]
+- [[Three_Lines_Model]]
+- [[Internal_Audit]]
+- [[Audit_Committee]]
+- [[External_Auditor]]
+- [[IT_General_Controls]]
+- [[IT_Application_Controls]]
+- [[GRC_Platform]]
+- [[Continuous_Controls_Monitoring]]
+- [[SOC_1_Report]]
 - [[Deloitte]]

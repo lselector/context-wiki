@@ -7,28 +7,28 @@ tags: [coso, framework, internal-control, erm]
 
 COSO — the Committee of Sponsoring Organizations of the Treadway
 Commission — is the private-sector body whose frameworks are the
-leading criteria for designing and assessing [[Internal Control]].
+leading criteria for designing and assessing [[Internal_Control]].
 Its sponsoring organizations include the [[AICPA]], [[FEI]], and
 [[IIA]].
 
 Key facts:
-- The [[COSO Internal Control Framework]] (1992; updated May 2013
+- The [[COSO_Internal_Control_Framework]] (1992; updated May 2013
   with 5 components and 17 principles) is the framework most US
-  public companies use for the [[SOX Section 404]] [[ICFR]]
+  public companies use for the [[SOX_Section_404]] [[ICFR]]
   assessment; the [[SEC]] cites it as a suitable framework.
-- The [[COSO ERM Framework]] (2004; updated 2017, 5 components and
-  20 principles) covers [[Enterprise Risk Management]] and is
+- The [[COSO_ERM_Framework]] (2004; updated 2017, 5 components and
+  20 principles) covers [[Enterprise_Risk_Management]] and is
   complementary to — not a replacement for — the IC framework.
 - Its 2009 Guidance on Monitoring Internal Control Systems (authored
-  by [[Grant Thornton]]) elaborates
-  [[Monitoring of Internal Control]], [[Key Controls]], and
-  [[Persuasive Information]].
-- A 1994 addendum addressed [[Safeguarding of Assets]]; 2006
+  by [[Grant_Thornton]]) elaborates
+  [[Monitoring_of_Internal_Control]], [[Key_Controls]], and
+  [[Persuasive_Information]].
+- A 1994 addendum addressed [[Safeguarding_of_Assets]]; 2006
   guidance targeted smaller public companies.
 
 ## Related concepts
-[[COSO Internal Control Framework]], [[COSO ERM Framework]],
-[[Monitoring of Internal Control]], [[Internal Control]], [[ICFR]]
+[[COSO_Internal_Control_Framework]], [[COSO_ERM_Framework]],
+[[Monitoring_of_Internal_Control]], [[Internal_Control]], [[ICFR]]
 
 ## Sources
 [[coso_ic_framework_2013_executive_summary]],

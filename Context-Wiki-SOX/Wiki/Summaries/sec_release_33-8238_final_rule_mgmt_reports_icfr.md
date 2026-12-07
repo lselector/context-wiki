@@ -16,12 +16,12 @@ tags:
 ## Overview
 
 SEC Release Nos. 33-8238 / 34-47986 (June 5, 2003) is the foundational
-implementing rule for [[SOX Section 404]] of the [[Sarbanes-Oxley Act]].
+implementing rule for [[SOX_Section_404]] of the [[Sarbanes-Oxley_Act]].
 It requires every Exchange Act reporting company (other than registered
 investment companies) to include in its annual report a report of
-management on the company's [[ICFR]] plus the [[External Auditor]]'s
-attestation report. It also amends the [[SOX Section 302]] certification
-rules and requires Section 302 and [[SOX Section 906]] certifications to
+management on the company's [[ICFR]] plus the [[External_Auditor]]'s
+attestation report. It also amends the [[SOX_Section_302]] certification
+rules and requires Section 302 and [[SOX_Section_906]] certifications to
 be filed as exhibits to annual and quarterly reports so investors, the
 SEC, and the Department of Justice can monitor compliance via EDGAR.
 
@@ -42,15 +42,15 @@ procedures that:
    expenditures occur only per management/director authorization; and
 3. Provide reasonable assurance regarding prevention or timely detection
    of unauthorized acquisition, use, or disposition of assets
-   ([[Safeguarding of Assets]]) that could materially affect the
+   ([[Safeguarding_of_Assets]]) that could materially affect the
    financial statements.
 
-The release traces the lineage of [[Internal Control]] from the
-[[Foreign Corrupt Practices Act]] of 1977 through the Treadway
+The release traces the lineage of [[Internal_Control]] from the
+[[Foreign_Corrupt_Practices_Act]] of 1977 through the Treadway
 Commission to [[COSO]]'s 1992 Internal Control — Integrated Framework
 and its 1994 safeguarding-of-assets addendum, and deliberately limits
 the definition to the financial-reporting subset of the
-[[COSO Internal Control Framework]] (not operations or broad compliance
+[[COSO_Internal_Control_Framework]] (not operations or broad compliance
 objectives).
 
 ## Required contents of management's annual internal control report
@@ -62,7 +62,7 @@ The internal control report must contain:
 - A statement identifying the evaluation framework used by management;
 - Management's assessment of ICFR effectiveness as of fiscal year-end,
   stating whether ICFR is effective and disclosing any
-  [[Material Weakness]] identified — management may **not** conclude
+  [[Material_Weakness]] identified — management may **not** conclude
   ICFR is effective if one or more material weaknesses exist; and
 - A statement that the registered public accounting firm has issued an
   attestation report on management's assessment (the attestation report
@@ -74,12 +74,12 @@ The internal control report must contain:
 - Management must base its evaluation on a **suitable, recognized
   control framework** established by a due-process body — free from
   bias, permitting consistent measurement, sufficiently complete, and
-  relevant to ICFR. The [[COSO Internal Control Framework]] qualifies
+  relevant to ICFR. The [[COSO_Internal_Control_Framework]] qualifies
   but is not mandated (CoCo and the Turnbull Report are alternatives).
-- Auditor independence: the [[External Auditor]] may assist in
+- Auditor independence: the [[External_Auditor]] may assist in
   documenting controls only with active management involvement — a
   reminder tied to the SEC's non-audit-services independence rules and
-  the [[Management Assessment Process]].
+  the [[Management_Assessment_Process]].
 
 ## Quarterly and certification requirements
 
@@ -88,9 +88,9 @@ The internal control report must contain:
   fiscal quarter that has materially affected, or is reasonably likely
   to materially affect, ICFR.
 - The release distinguishes ICFR from the broader
-  [[Disclosure Controls and Procedures]] evaluated under
-  [[SOX Section 302]], and revised the certification forms accordingly.
-- [[SOX Section 906]] certifications (18 U.S.C. 1350, with criminal
+  [[Disclosure_Controls_and_Procedures]] evaluated under
+  [[SOX_Section_302]], and revised the certification forms accordingly.
+- [[SOX_Section_906]] certifications (18 U.S.C. 1350, with criminal
   penalties) must accompany periodic reports as exhibits.
 
 ## Scope and transition
@@ -103,10 +103,10 @@ The internal control report must contain:
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]], [[SOX Section 404]], [[SOX Section 302]],
-  [[SOX Section 906]]
-- [[ICFR]], [[Internal Control]], [[Management Assessment Process]],
-  [[Disclosure Controls and Procedures]], [[Safeguarding of Assets]]
-- [[Material Weakness]], [[External Auditor]], [[Audit Committee]]
-- [[COSO]], [[COSO Internal Control Framework]],
-  [[Foreign Corrupt Practices Act]], [[SEC]], [[PCAOB]], [[AICPA]]
+- [[Sarbanes-Oxley_Act]], [[SOX_Section_404]], [[SOX_Section_302]],
+  [[SOX_Section_906]]
+- [[ICFR]], [[Internal_Control]], [[Management_Assessment_Process]],
+  [[Disclosure_Controls_and_Procedures]], [[Safeguarding_of_Assets]]
+- [[Material_Weakness]], [[External_Auditor]], [[Audit_Committee]]
+- [[COSO]], [[COSO_Internal_Control_Framework]],
+  [[Foreign_Corrupt_Practices_Act]], [[SEC]], [[PCAOB]], [[AICPA]]

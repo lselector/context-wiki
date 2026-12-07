@@ -27,8 +27,8 @@ responsibilities, e.g., AU-C 200 overall objectives, 230 documentation,
 500s (audit evidence), 600s (using the work of others, incl. AU-C 600
 group audits and AU-C 610 internal auditors), 700s (reporting), 800s
 (special considerations), and 900s (U.S. special considerations). For a
-SOX-focused wiki the key section is **[[AU-C 940]]** (printed pages
-1801–1878), the AICPA's counterpart to the PCAOB's [[AS 2201]].
+SOX-focused wiki the key section is **[[AU-C_940]]** (printed pages
+1801–1878), the AICPA's counterpart to the PCAOB's [[AS_2201]].
 
 ## AU-C 940 — An Audit of ICFR Integrated with an Audit of Financial Statements
 
@@ -38,12 +38,12 @@ December 15, 2016.
 
 ### Scope and objectives
 - Applies only when an auditor is **engaged** to audit [[ICFR]]
-  integrated with a financial statement audit (an [[Integrated Audit]])
+  integrated with a financial statement audit (an [[Integrated_Audit]])
   — typically banks/depository institutions (FDICIA), certain
   governmental or contractual mandates, or voluntary engagements, since
-  non-issuers are not subject to [[SOX Section 404]](b).
+  non-issuers are not subject to [[SOX_Section_404]](b).
 - Objectives: obtain reasonable assurance about whether a
-  [[Material Weakness]] exists as of the date of management's
+  [[Material_Weakness]] exists as of the date of management's
   assessment, and express a written opinion on ICFR effectiveness,
   communicating with management and those charged with governance.
 
@@ -52,12 +52,12 @@ December 15, 2016.
   maintenance; recording per the applicable framework and authorized
   receipts/expenditures; prevention or timely detection of unauthorized
   asset acquisition, use, or disposition), noting inherent limitations —
-  human failure, collusion, [[Management Override]].
+  human failure, collusion, [[Management_Override]].
 - Preconditions: management must acknowledge responsibility for
   designing, implementing, and maintaining effective ICFR; evaluate ICFR
   using **suitable and available criteria** (e.g., the
-  [[COSO Internal Control Framework]]); provide a written
-  [[Management Assessment Process]] report accompanying the auditor's
+  [[COSO_Internal_Control_Framework]]); provide a written
+  [[Management_Assessment_Process]] report accompanying the auditor's
   report; support the assessment with sufficient documentation; and give
   the auditor full access. Refusal to provide a written assessment is a
   scope limitation.
@@ -66,27 +66,27 @@ December 15, 2016.
 
 ### Audit approach (parallel to AS 2201)
 - Integrate testing to support both the ICFR opinion and control risk
-  assessments; focus on higher-risk areas and [[Fraud Risk]], including
+  assessments; focus on higher-risk areas and [[Fraud_Risk]], including
   management override.
-- Use a [[Top-Down Risk Assessment]]: identify and test
-  [[Entity-Level Controls]]; evaluate whether the components of ICFR
+- Use a [[Top-Down_Risk_Assessment]]: identify and test
+  [[Entity-Level_Controls]]; evaluate whether the components of ICFR
   are **present, functioning, and operating together** (COSO language);
-  evaluate the [[Period-End Financial Reporting Process]]; identify
+  evaluate the [[Period-End_Financial_Reporting_Process]]; identify
   significant classes of transactions, account balances, disclosures,
   and relevant assertions via inherent risk factors (SAS 145);
   understand transaction flows, IT effects, and general IT controls
-  ([[IT General Controls]]); select and test controls that address the
+  ([[IT_General_Controls]]); select and test controls that address the
   assessed risks.
 - Test design effectiveness and operating effectiveness; scale evidence
   to control risk; use rollforward procedures from interim testing; vary
   testing year to year for unpredictability. The
-  [[External Auditor]] may use the work of internal auditors or others
+  [[External_Auditor]] may use the work of internal auditors or others
   (AU-C 610) scaled to competence, objectivity, and control risk.
 
 ### Deficiencies, opinions, and communications
 - Evaluate the severity of each deficiency, individually and in
-  combination, to identify any [[Material Weakness]] or
-  [[Significant Deficiency]]; test [[Compensating Controls]] before
+  combination, to identify any [[Material_Weakness]] or
+  [[Significant_Deficiency]]; test [[Compensating_Controls]] before
   relying on them; apply the prudent-official test.
 - A material weakness requires an **adverse opinion**; inability to
   obtain evidence requires disclaiming; subsequent-events procedures
@@ -113,13 +113,13 @@ December 15, 2016.
 
 ## Related concepts
 
-- [[AICPA]], [[GAAS]], [[AU-C 940]], [[AS 2201]], [[PCAOB]], [[SEC]]
-- [[ICFR]], [[Internal Control]], [[Integrated Audit]],
-  [[Management Assessment Process]]
-- [[Top-Down Risk Assessment]], [[Entity-Level Controls]],
-  [[Period-End Financial Reporting Process]], [[IT General Controls]],
+- [[AICPA]], [[GAAS]], [[AU-C_940]], [[AS_2201]], [[PCAOB]], [[SEC]]
+- [[ICFR]], [[Internal_Control]], [[Integrated_Audit]],
+  [[Management_Assessment_Process]]
+- [[Top-Down_Risk_Assessment]], [[Entity-Level_Controls]],
+  [[Period-End_Financial_Reporting_Process]], [[IT_General_Controls]],
   [[Walkthrough]]
-- [[Material Weakness]], [[Significant Deficiency]],
-  [[Compensating Controls]], [[Fraud Risk]], [[Management Override]]
-- [[COSO Internal Control Framework]], [[Sarbanes-Oxley Act]],
-  [[SOX Section 404]], [[External Auditor]], [[Internal Audit|Internal Audit Function]]
+- [[Material_Weakness]], [[Significant_Deficiency]],
+  [[Compensating_Controls]], [[Fraud_Risk]], [[Management_Override]]
+- [[COSO_Internal_Control_Framework]], [[Sarbanes-Oxley_Act]],
+  [[SOX_Section_404]], [[External_Auditor]], [[Internal_Audit|Internal Audit Function]]

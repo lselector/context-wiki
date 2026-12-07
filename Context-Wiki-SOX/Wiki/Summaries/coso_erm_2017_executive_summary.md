@@ -16,15 +16,15 @@ tags:
 
 In June 2017, [[COSO]] published Enterprise Risk Management — Integrating
 with Strategy and Performance, updating its 2004 Enterprise Risk
-Management — Integrated Framework. The updated [[COSO ERM Framework]]
-positions [[Enterprise Risk Management]] not as a function, department, or
+Management — Integrated Framework. The updated [[COSO_ERM_Framework]]
+positions [[Enterprise_Risk_Management]] not as a function, department, or
 checklist, but as "the culture, capabilities, and practices that
 organizations integrate with strategy-setting and apply when they carry out
 that strategy, with a purpose of managing risk in creating, preserving, and
 realizing value." It was authored by PwC for the COSO Board. The framework
-is complementary to the [[COSO Internal Control Framework]]; the two are
+is complementary to the [[COSO_Internal_Control_Framework]]; the two are
 distinct, neither supersedes the other, and ERM addresses more than
-[[Internal Control]] — it also covers strategy-setting, governance,
+[[Internal_Control]] — it also covers strategy-setting, governance,
 stakeholder communication, and performance measurement.
 
 ## Why the update
@@ -49,7 +49,7 @@ framework highlights two aspects with potentially greater effect on value:
    mission, vision, and core values.
 2. **The implications from the strategy chosen** — each alternative
    strategy carries its own risk profile, which the board and management
-   must weigh against the entity's [[Risk Appetite]].
+   must weigh against the entity's [[Risk_Appetite]].
 
 ## The five components
 
@@ -59,21 +59,21 @@ components spanning mission through enhanced value:
 1. **Governance and Culture** — governance sets the organization's tone
    and oversight responsibilities for ERM; culture pertains to ethical
    values, desired behaviors, and understanding of risk (parallels the
-   [[Control Environment]] and [[Tone at the Top]]).
+   [[Control_Environment]] and [[Tone_at_the_Top]]).
 2. **Strategy and Objective-Setting** — ERM, strategy, and
    objective-setting work together; a risk appetite is established and
    aligned with strategy; business objectives put strategy into practice.
 3. **Performance** — risks to strategy and business objectives are
    identified, assessed by severity, and prioritized in the context of
    risk appetite; risk responses are selected and a portfolio view of
-   risk is developed (extends the [[Risk Assessment]] discipline).
+   risk is developed (extends the [[Risk_Assessment]] discipline).
 4. **Review and Revision** — reviewing entity performance to consider
    how well ERM components function over time and in light of substantial
-   change (analogous to [[Monitoring of Internal Control]]).
+   change (analogous to [[Monitoring_of_Internal_Control]]).
 5. **Information, Communication, and Reporting** — a continual process of
    obtaining and sharing information from internal and external sources,
    flowing up, down, and across the organization (parallels
-   [[Information and Communication]]).
+   [[Information_and_Communication]]).
 
 ## The twenty principles
 
@@ -102,8 +102,8 @@ enterprise resilience. The board's risk oversight role includes reviewing
 and challenging proposed strategy and risk appetite, significant business
 decisions, responses to performance fluctuations and deviations from core
 values, and approving management incentives — responsibilities that in
-public companies intersect with [[Audit Committee]] duties and the
-governance expectations underlying the [[Sarbanes-Oxley Act]].
+public companies intersect with [[Audit_Committee]] duties and the
+governance expectations underlying the [[Sarbanes-Oxley_Act]].
 
 ## Looking into the future
 
@@ -114,16 +114,16 @@ activities, and building stronger, more resilient organizations.
 
 ## Related concepts
 
-- [[COSO ERM Framework]]
-- [[COSO Internal Control Framework]]
-- [[Enterprise Risk Management]]
-- [[Risk Appetite]]
-- [[Risk Assessment]]
-- [[Internal Control]]
-- [[Control Environment]]
-- [[Information and Communication]]
-- [[Monitoring of Internal Control]]
-- [[Audit Committee]]
+- [[COSO_ERM_Framework]]
+- [[COSO_Internal_Control_Framework]]
+- [[Enterprise_Risk_Management]]
+- [[Risk_Appetite]]
+- [[Risk_Assessment]]
+- [[Internal_Control]]
+- [[Control_Environment]]
+- [[Information_and_Communication]]
+- [[Monitoring_of_Internal_Control]]
+- [[Audit_Committee]]
 - [[COSO]]
 - [[FEI]]
 - [[AICPA]]

@@ -19,13 +19,13 @@ This December 2019 guide from [[FEI]]'s Committee on Corporate Reporting
 preparers design and operate an effective system of [[ICFR]] over
 **business combinations** (acquisitions), one of the most complex,
 judgment-intensive areas of financial reporting. It targets compliance
-with Section 404(a) of the [[Sarbanes-Oxley Act]] (management's
-[[SOX Section 404]] assessment) and reflects the persistent preparer
-challenge of translating high-level [[Internal Control]] theory from
-principles (such as the [[COSO Internal Control Framework]]) into
+with Section 404(a) of the [[Sarbanes-Oxley_Act]] (management's
+[[SOX_Section_404]] assessment) and reflects the persistent preparer
+challenge of translating high-level [[Internal_Control]] theory from
+principles (such as the [[COSO_Internal_Control_Framework]]) into
 practice. The document is explicitly non-authoritative: its example risks
-and [[Control Activities]] must be tailored to each company's own
-[[Risk Assessment]], materiality, and transaction-specific facts and
+and [[Control_Activities]] must be tailored to each company's own
+[[Risk_Assessment]], materiality, and transaction-specific facts and
 circumstances.
 
 ## Approach
@@ -49,25 +49,25 @@ example risk. Three organizing questions:
 
 ## Management review controls
 
-Business combinations rely heavily on [[Management Review Controls]] due
+Business combinations rely heavily on [[Management_Review_Controls]] due
 to complexity, subjectivity, and estimation uncertainty. Design and
 operation questions include: the control's objective and risks addressed;
 the control owner's competence and authority; procedures validating
 completeness and accuracy of data used in the control (see
-[[Information Produced by the Entity]]); what is reviewed (significant
+[[Information_Produced_by_the_Entity]]); what is reviewed (significant
 assumptions, data, methodology); quantitative/qualitative thresholds
-calibrated to detect a [[Material Weakness]]-level misstatement; and
+calibrated to detect a [[Material_Weakness]]-level misstatement; and
 follow-up procedures for items exceeding thresholds. Recommended evidence
 practices: keep a list of follow-up items and resolutions, retain
 multiple iterations of calculations showing adjustments, keep email
 threads of reviewer questions and preparer responses, and document formal
-review meetings in minutes — evidence the [[External Auditor]] will need
-when testing the controls under [[AS 2201]].
+review meetings in minutes — evidence the [[External_Auditor]] will need
+when testing the controls under [[AS_2201]].
 
 ## Valuation of assets acquired and liabilities assumed
 
 Under ASC 805, acquired assets and assumed liabilities are measured at
-acquisition-date fair value; the [[Purchase Price Allocation]] (PPA) is
+acquisition-date fair value; the [[Purchase_Price_Allocation]] (PPA) is
 one of the most critical and complex steps. Example risk/control pairs
 have a "relevant competent leader" (who may sit outside accounting —
 e.g., FP&A, tax, or M&A):
@@ -97,29 +97,29 @@ targets, higher for growth targets) is a useful reasonableness check.
 ## Other acquisition accounting and policy alignment
 
 Additional sections cover controls over manual journal entries (see
-[[Journal Entry Controls]]) recorded for the acquisition, consolidation
+[[Journal_Entry_Controls]]) recorded for the acquisition, consolidation
 of the target, financial statement disclosures, measurement period
 adjustments, and aligning the target's accounting policies with the
 acquirer's — plus integrating the target into the acquirer's
-[[Control Environment]]. Appendix A gives account-level risk
+[[Control_Environment]]. Appendix A gives account-level risk
 considerations; Appendix B summarizes the example risk and control
 activities.
 
 ## Related concepts
 
 - [[ICFR]]
-- [[SOX Section 404]]
-- [[Internal Control]]
-- [[Control Activities]]
-- [[Management Review Controls]]
-- [[Purchase Price Allocation]]
-- [[Business Combinations]]
-- [[Journal Entry Controls]]
-- [[Information Produced by the Entity]]
-- [[Risk Assessment]]
-- [[Control Environment]]
-- [[Material Weakness]]
-- [[COSO Internal Control Framework]]
-- [[AS 2201]]
-- [[External Auditor]]
+- [[SOX_Section_404]]
+- [[Internal_Control]]
+- [[Control_Activities]]
+- [[Management_Review_Controls]]
+- [[Purchase_Price_Allocation]]
+- [[Business_Combinations]]
+- [[Journal_Entry_Controls]]
+- [[Information_Produced_by_the_Entity]]
+- [[Risk_Assessment]]
+- [[Control_Environment]]
+- [[Material_Weakness]]
+- [[COSO_Internal_Control_Framework]]
+- [[AS_2201]]
+- [[External_Auditor]]
 - [[FEI]]

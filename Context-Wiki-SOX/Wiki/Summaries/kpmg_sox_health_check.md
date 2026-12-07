@@ -25,7 +25,7 @@ companies should have regular check-ups rather than wait
 for symptoms (it is more expensive and stressful to
 remediate after something goes wrong or after a "close
 call"). KPMG observes that [[ICFR]] programs often focus on
-compliance with the [[Sarbanes-Oxley Act]], with less focus
+compliance with the [[Sarbanes-Oxley_Act]], with less focus
 on identifying control efficiencies or value-add
 activities.
 
@@ -34,14 +34,14 @@ activities.
 A healthy, strategically aligned [[ICFR]] program helps to:
 
 - Ensure a strong 404a process (management's assessment
-  under [[SOX Section 404]]).
+  under [[SOX_Section_404]]).
 - Reduce the impact of control issues.
 - Avoid negative economic impacts related to a
-  [[Material Weakness]].
+  [[Material_Weakness]].
 - Develop stronger controls that enhance company
   performance.
-- Avoid erosion of [[Audit Committee]] confidence.
-- Focus on the [[Total Cost of Control]].
+- Avoid erosion of [[Audit_Committee]] confidence.
+- Focus on the [[Total_Cost_of_Control]].
 - Drive improvements through a culture that embraces
   change.
 
@@ -51,15 +51,15 @@ Using quantitative and qualitative criteria, it benchmarks
 the company on questions such as:
 
 - What is the strategy for the ICFR program?
-- How is the [[Total Cost of Control]] managed?
-- Does the [[SOX Compliance Program]] add value to the
+- How is the [[Total_Cost_of_Control]] managed?
+- Does the [[SOX_Compliance_Program]] add value to the
   company and its processes?
 - How effective is the ICFR risk assessment
-  ([[Top-Down Risk Assessment]])?
+  ([[Top-Down_Risk_Assessment]])?
 - How is technology leveraged, and what level of
   automation exists in the control portfolio?
 - How does the company align with its
-  [[External Auditor]]s?
+  [[External_Auditor]]s?
 
 Actionable outcomes: lower total cost of control, improved
 ICFR governance, enhanced team performance, and improved
@@ -89,7 +89,7 @@ higher-maturity characteristics:
 | --- | --- | --- |
 | Strategy | Basic compliance driven | Value-driven culture |
 | Risk Assessment | Aged or unclear scoping | Identifies emerging issues |
-| [[Entity-Level Controls]] (ELCs) | Undeveloped enterprise view | Integrates with enterprise |
+| [[Entity-Level_Controls]] (ELCs) | Undeveloped enterprise view | Integrates with enterprise |
 | Control Selection | Controls not aligned to business | Risk and control advisor |
 | Testing Strategy | Unclear or misaligned | Efficient and evolving |
 | Evaluating Results | Exception scorekeeper | Proactive management of root causes |
@@ -101,24 +101,24 @@ Performed alone, the Health Check is an objective [[ICFR]]
 program review. Combined with KPMG's **Controls Portfolio
 Analysis (CPAM)**, it adds a comprehensive quantitative
 view of the controls portfolio, including the
-[[Total Cost of Control]] and its components. CPAM supports
-[[Controls Rationalization]] efforts and process
+[[Total_Cost_of_Control]] and its components. CPAM supports
+[[Controls_Rationalization]] efforts and process
 improvements — reducing risks and costs, increasing
 reliance, and driving value.
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]]
-- [[SOX Section 404]]
+- [[Sarbanes-Oxley_Act]]
+- [[SOX_Section_404]]
 - [[ICFR]]
-- [[SOX Compliance Program]]
-- [[Internal Control]]
-- [[Material Weakness]]
-- [[Entity-Level Controls]]
-- [[Audit Committee]]
-- [[External Auditor]]
-- [[Top-Down Risk Assessment]]
-- [[Total Cost of Control]]
-- [[Controls Rationalization]]
-- [[ICFR Maturity Model]]
+- [[SOX_Compliance_Program]]
+- [[Internal_Control]]
+- [[Material_Weakness]]
+- [[Entity-Level_Controls]]
+- [[Audit_Committee]]
+- [[External_Auditor]]
+- [[Top-Down_Risk_Assessment]]
+- [[Total_Cost_of_Control]]
+- [[Controls_Rationalization]]
+- [[ICFR_Maturity_Model]]
 - [[KPMG]]

@@ -6,8 +6,8 @@ tags: [auditboard, grc, sox, technology]
 ---
 
 AuditBoard is a provider of purpose-built audit, risk, and controls
-management software — a [[GRC Platform]] used to run
-[[SOX Compliance Program]] work such as control documentation,
+management software — a [[GRC_Platform]] used to run
+[[SOX_Compliance_Program]] work such as control documentation,
 testing, dashboarding, and reporting.
 
 Key facts:
@@ -20,8 +20,8 @@ Key facts:
   (stages 3-4) significantly easier and more effective.
 
 ## Related concepts
-[[GRC Platform]], [[SOX Compliance Program]],
-[[Continuous Controls Monitoring]], [[AI in SOX Compliance]],
+[[GRC_Platform]], [[SOX_Compliance_Program]],
+[[Continuous_Controls_Monitoring]], [[AI_in_SOX_Compliance]],
 [[Protiviti]]
 
 ## Sources

@@ -21,15 +21,15 @@ Key facts:
   fraud), 300s-400s risk assessment (AU-C 315), 500s evidence,
   600s using others' work (AU-C 600, 610), 700s reporting, 800s
   special considerations, 900s U.S. special considerations.
-- For SOX-adjacent work the key section is [[AU-C 940]] on the
-  [[Integrated Audit]] of [[ICFR]]; also relevant: AU-C 265
+- For SOX-adjacent work the key section is [[AU-C_940]] on the
+  [[Integrated_Audit]] of [[ICFR]]; also relevant: AU-C 265
   (communicating internal control matters), AU-C 402 (service
   organizations), AU-C 610 (internal auditors).
-- Issuer audits instead follow PCAOB standards such as [[AS 2201]].
+- Issuer audits instead follow PCAOB standards such as [[AS_2201]].
 
 ## Related concepts
-[[AICPA]], [[AU-C 940]], [[AS 2201]], [[PCAOB]],
-[[External Auditor]]
+[[AICPA]], [[AU-C_940]], [[AS_2201]], [[PCAOB]],
+[[External_Auditor]]
 
 ## Sources
 [[aicpa_au-c_sections_clarified_auditing_standards]]

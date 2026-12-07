@@ -34,3 +34,7 @@ and structural changes.
   links and alias links).
 * Generated Dashboards/Index.md from page
   frontmatter (114 pages indexed).
+
+## 2026-12-07
+
+- Renamed pages to use underscores instead of spaces and quotes, and rewrote every wiki link to match. Readable names stay in each page's title field.

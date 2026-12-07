@@ -16,14 +16,14 @@ tags:
 
 Issued in January 2009 under COSO chair Larry Rittenberg, with Grant
 Thornton as author (project leader Trent Gazzaway), this guidance
-elaborates on the monitoring component of the [[COSO Internal Control Framework]] — see [[Monitoring of Internal Control]]. [[COSO]] observed
+elaborates on the monitoring component of the [[COSO_Internal_Control_Framework]] — see [[Monitoring_of_Internal_Control]]. [[COSO]] observed
 that many organizations underutilized monitoring: they either failed to
 leverage existing monitoring to support conclusions about [[ICFR]]
 effectiveness (adding redundant year-end procedures instead), or lacked
 effective ongoing monitoring altogether. The guidance helps organizations
 "build in" rather than "add on" monitoring, improving both effectiveness
 and efficiency — a direct response to the cost pressures of
-[[SOX Section 404]] compliance under the [[Sarbanes-Oxley Act]]. The raw
+[[SOX_Section_404]] compliance under the [[Sarbanes-Oxley_Act]]. The raw
 PDF (236 pp.) bundles all three volumes: Volume I Guidance, Volume II
 Application (with Appendix A reproducing the 20 principles of COSO's 2006
 guidance for smaller public companies and a glossary), and Volume III
@@ -35,9 +35,9 @@ Monitoring "ensures that internal control continues to operate
 effectively" and provides value in three ways:
 
 - Enables management and the board to determine that all five components
-  of [[Internal Control]] continue to operate effectively over time,
-  supporting external assertions such as [[SOX Section 302]] and
-  [[SOX Section 404]] certifications.
+  of [[Internal_Control]] continue to operate effectively over time,
+  supporting external assertions such as [[SOX_Section_302]] and
+  [[SOX_Section_404]] certifications.
 - Provides timely evidence of changes so deficiencies are corrected
   before they materially affect objectives.
 - Promotes good control operation — people perform duties properly when
@@ -55,13 +55,13 @@ The guidance articulates a three-stage monitoring model.
 
 ### 1. Establish a foundation for monitoring
 
-- **[[Tone at the Top]]** — management's and the board's expressed
+- **[[Tone_at_the_Top]]** — management's and the board's expressed
   beliefs about the importance of monitoring drive its effectiveness.
 - **Organizational structure** — management owns the internal control
-  system; the board (including the [[Audit Committee]]) provides
+  system; the board (including the [[Audit_Committee]]) provides
   governance and oversight, and should arrange objective monitoring of
   controls senior management cannot self-monitor, such as the risk of
-  [[Management Override]] — often via the [[Internal Audit]] function.
+  [[Management_Override]] — often via the [[Internal_Audit]] function.
 - **Evaluators** — monitoring is conducted by evaluators with adequate
   **competence** (knowledge of controls and what constitutes a
   deficiency) and **objectivity** (no vested interest in the results).
@@ -74,24 +74,24 @@ The guidance articulates a three-stage monitoring model.
 
 A four-step logical progression:
 
-1. **Prioritize risks** — link monitoring to the [[Risk Assessment]]
+1. **Prioritize risks** — link monitoring to the [[Risk_Assessment]]
    component; focus on "meaningful risks" that could have a consequential
    effect on objectives.
-2. **Identify [[Key Controls]]** — controls whose failure could
+2. **Identify [[Key_Controls]]** — controls whose failure could
    materially affect objectives without timely detection by other
    controls, or whose operation prevents/detects other control failures;
    key controls may reside in any of the five components, including the
-   [[Control Environment]] and [[Control Activities]].
-3. **Identify [[Persuasive Information]]** — sufficient, suitable
+   [[Control_Environment]] and [[Control_Activities]].
+3. **Identify [[Persuasive_Information]]** — sufficient, suitable
    (relevant, reliable, timely) information. **Direct information**
    (observation, reperformance) gives an unobstructed view of control
    operation; **indirect information** (operating statistics, key risk
    and performance indicators, comparative industry metrics) can flag
    anomalies but loses persuasive power over time and must periodically
    be revalidated with direct information.
-4. **Implement monitoring** — through [[Ongoing Monitoring]] (built into
+4. **Implement monitoring** — through [[Ongoing_Monitoring]] (built into
    routine operations: supervisory activities, trend analysis,
-   reconciliations, automated tools) and/or [[Separate Evaluations]]
+   reconciliations, automated tools) and/or [[Separate_Evaluations]]
    (periodic, more objective assessments that reconfirm ongoing
    monitoring). Higher risk shortens the interval between separate
    evaluations.
@@ -99,17 +99,17 @@ A four-step logical progression:
 ### 3. Assess and report results
 
 - Prioritize identified deficiencies by likelihood of material effect,
-  effectiveness of [[Compensating Controls]], and aggregation of
-  multiple deficiencies — the same logic used in [[Material Weakness]]
-  and [[Significant Deficiency]] evaluation.
+  effectiveness of [[Compensating_Controls]], and aggregation of
+  multiple deficiencies — the same logic used in [[Material_Weakness]]
+  and [[Significant_Deficiency]] evaluation.
 - Report each deficiency to the person responsible for the control and
   to management at least one level higher; severe deficiencies go to the
   board; suspected fraud bypasses the responsible person and goes to
   senior management and the board.
 - Externally, well-designed monitoring supports assertions and can be
   tuned (more objective evaluators, more direct information, more formal
-  documentation) so the [[External Auditor]] and regulators can rely on
-  it, improving audit efficiency under [[AS 2201]].
+  documentation) so the [[External_Auditor]] and regulators can rely on
+  it, improving audit efficiency under [[AS_2201]].
 
 ## Other considerations
 
@@ -119,9 +119,9 @@ A four-step logical progression:
   evaluations.
 - **Technology** — automated control monitoring tools ("continuous
   controls monitoring," e.g., threshold checks, duplicate-payment
-  detection, [[Segregation of Duties]] analysis) and workflow-based
+  detection, [[Segregation_of_Duties]] analysis) and workflow-based
   process management tools enhance monitoring; their own reliability
-  depends on [[IT General Controls]].
+  depends on [[IT_General_Controls]].
 - **Documentation and scalability** — smaller organizations with direct
   senior-management knowledge need less formal documentation; external
   reporting requirements push all organizations toward more formality.
@@ -142,22 +142,22 @@ and boards.
 
 ## Related concepts
 
-- [[Monitoring of Internal Control]]
-- [[COSO Internal Control Framework]]
-- [[Internal Control]]
+- [[Monitoring_of_Internal_Control]]
+- [[COSO_Internal_Control_Framework]]
+- [[Internal_Control]]
 - [[ICFR]]
-- [[Key Controls]]
-- [[Persuasive Information]]
-- [[Ongoing Monitoring]]
-- [[Separate Evaluations]]
-- [[Tone at the Top]]
-- [[Internal Audit]]
-- [[Risk Assessment]]
-- [[Material Weakness]]
-- [[Significant Deficiency]]
-- [[IT General Controls]]
-- [[Segregation of Duties]]
-- [[SOX Section 404]]
-- [[AS 2201]]
+- [[Key_Controls]]
+- [[Persuasive_Information]]
+- [[Ongoing_Monitoring]]
+- [[Separate_Evaluations]]
+- [[Tone_at_the_Top]]
+- [[Internal_Audit]]
+- [[Risk_Assessment]]
+- [[Material_Weakness]]
+- [[Significant_Deficiency]]
+- [[IT_General_Controls]]
+- [[Segregation_of_Duties]]
+- [[SOX_Section_404]]
+- [[AS_2201]]
 - [[COSO]]
-- [[External Auditor]]
+- [[External_Auditor]]

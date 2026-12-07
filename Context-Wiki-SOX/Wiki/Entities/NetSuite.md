@@ -7,27 +7,27 @@ tags: [netsuite, erp, grc, sox]
 
 NetSuite is a cloud ERP acquired by [[Oracle]] in 2016, with
 40,000+ customers. Its built-in GRC features map directly to
-[[SOX Section 404]] control objectives over [[ICFR]].
+[[SOX_Section_404]] control objectives over [[ICFR]].
 
 Key facts:
-- Always-on [[Audit Trail]] ("system notes") records user,
+- Always-on [[Audit_Trail]] ("system notes") records user,
   timestamp, and before/after values for all transaction and
   configuration changes; a Login Audit Trail records every sign-in.
 - Role-based security: 630+ permissions across nearly 5,000 tasks;
   standard roles should be cloned, not assigned, following
-  [[Least Privilege]]; role restrictions scope data by subsidiary
+  [[Least_Privilege]]; role restrictions scope data by subsidiary
   or department.
 - SuiteFlow approval workflows, period locking, and saved-search
-  alerts enforce [[Internal Control]] and flag
-  [[Segregation of Duties]] conflicts — a form of
-  [[Continuous Controls Monitoring]].
+  alerts enforce [[Internal_Control]] and flag
+  [[Segregation_of_Duties]] conflicts — a form of
+  [[Continuous_Controls_Monitoring]].
 - Carries SOC 1 Type II / SOC 2 Type II attestations; auditors can
-  rely on its [[SOC 1 Report]] to reduce direct
-  [[IT General Controls]] testing.
+  rely on its [[SOC_1_Report]] to reduce direct
+  [[IT_General_Controls]] testing.
 
 ## Related concepts
-[[Oracle]], [[Audit Trail]], [[Segregation of Duties]],
-[[Access Controls]], [[Role-Based Access Control]], [[SOC 1 Report]]
+[[Oracle]], [[Audit_Trail]], [[Segregation_of_Duties]],
+[[Access_Controls]], [[Role-Based_Access_Control]], [[SOC_1_Report]]
 
 ## Sources
 [[netsuite_grc_native_compliance_features]],

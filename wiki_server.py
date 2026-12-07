@@ -18,7 +18,7 @@ Requires: flask, markdown, pyyaml (all present in the
 standard venv).
 
 Created: 2026-07-15
-Last updated: 2026-07-15
+Last updated: 2026-12-07
 """
 
 import html
@@ -114,6 +114,12 @@ app = Flask(__name__)
 
 
 # --------------------------------------------------------------
+def display(name):
+    """Readable form of a page name: underscores as spaces."""
+    return name.replace("_", " ")
+
+
+# --------------------------------------------------------------
 def page_index():
     """Map page name -> (section, Path) for all pages."""
     idx = {}
@@ -148,7 +154,7 @@ def wikify(text, idx):
     # --------------------------------------
     def repl(m):
         target = m.group(1).strip()
-        label = (m.group(2) or target).strip()
+        label = (m.group(2) or display(target)).strip()
         base = target.split("/")[-1]
         safe = html.escape(label)
         if base in idx:
@@ -246,7 +252,7 @@ def backlinks_html(name, idx):
             url = "/wiki/" + quote(other)
             hits.append(
                 f'<a href="{url}">'
-                f"{html.escape(other)}</a>"
+                f"{html.escape(display(other))}</a>"
             )
     if not hits:
         return ""
@@ -301,8 +307,9 @@ def wiki_page(name):
         wikify(body, idx), extensions=MD_EXTS
     )
     ptype = html.escape(str(meta.get("type", sec)))
+    title = str(meta.get("title", display(name)))
     article = (
-        f"<h1>{html.escape(name)}</h1>"
+        f"<h1>{html.escape(title)}</h1>"
         f'<div class="pagetype">{ptype}'
         f" &middot; {sec}</div>"
         + infobox_html(meta)
@@ -310,7 +317,7 @@ def wiki_page(name):
         + '<div style="clear:both"></div>'
         + backlinks_html(name, idx)
     )
-    return page_html(name, article, idx)
+    return page_html(title, article, idx)
 
 
 # --------------------------------------------------------------
@@ -333,7 +340,7 @@ def section_page(sec):
         url = "/wiki/" + quote(name)
         items.append(
             f'<li><a href="{url}">'
-            f"{html.escape(name)}</a>"
+            f"{html.escape(display(name))}</a>"
             f" &mdash; {desc}</li>"
         )
     body = (
@@ -361,7 +368,7 @@ def search():
         text = path.read_text(encoding="utf-8")
         low = text.lower()
         count = low.count(q.lower())
-        in_title = q.lower() in name.lower()
+        in_title = q.lower() in display(name).lower()
         if not count and not in_title:
             continue
         pos = max(low.find(q.lower()), 0)
@@ -389,7 +396,7 @@ def search_results_html(q, results):
         out.append(
             f'<div class="result">'
             f'<a href="{url}">'
-            f"<b>{html.escape(name)}</b></a>"
+            f"<b>{html.escape(display(name))}</b></a>"
             f" <small>({sec})</small><br>"
             f'<span class="snippet">{snip}</span>'
             "</div>"

@@ -20,21 +20,21 @@ used because official [[NetSuite]] whitepapers are
 bot-blocked) surveys the governance, risk, and compliance
 functionality built into the NetSuite cloud ERP and its
 SuiteApp/partner ecosystem. It maps those features to
-regulatory frameworks including the [[Sarbanes-Oxley Act]]
-([[SOX Section 404]]), GDPR, HIPAA, ASC 606/IFRS 15, and
+regulatory frameworks including the [[Sarbanes-Oxley_Act]]
+([[SOX_Section_404]]), GDPR, HIPAA, ASC 606/IFRS 15, and
 ASC 842/IFRS 16.
 
 ## Native compliance capabilities
 
-- Always-on [[Audit Trail]] and "system notes" for all
+- Always-on [[Audit_Trail]] and "system notes" for all
   transactions and configuration changes, recording user,
   timestamp, and before/after values, with drill-down from
   summary reports to each underlying record.
 - Role-based security and field-level permissions enforcing
-  least-privilege [[Access Controls]]; all permission and
+  least-privilege [[Access_Controls]]; all permission and
   record changes are logged for auditor review.
 - SuiteFlow workflows and SuiteScript customizations that
-  automate [[Internal Control]] enforcement — approval chains,
+  automate [[Internal_Control]] enforcement — approval chains,
   PO approvals, journal-entry holds — reducing manual-control
   risk.
 - Login Audit Trail, enforced MFA, IP restrictions, strong
@@ -44,8 +44,8 @@ ASC 842/IFRS 16.
   audits, ISO 27001/27018, PCI DSS; statutory audit-file
   exports (SAF-T, GDPdU) for electronic audits.
 - SuiteAnalytics and saved searches for monitoring control
-  KPIs and alerting on exceptions (e.g., [[Segregation of Duties]] violations, unusually large transactions) — a form
-  of [[Continuous Controls Monitoring]].
+  KPIs and alerting on exceptions (e.g., [[Segregation_of_Duties]] violations, unusually large transactions) — a form
+  of [[Continuous_Controls_Monitoring]].
 - Compliance 360 SuiteApp centralizing user-activity logs with
   real-time dashboards of who accessed or changed protected
   records.
@@ -57,14 +57,14 @@ ASC 842/IFRS 16.
 ## How NetSuite supports SOX 404
 
 - The built-in audit trail, role controls, and automated
-  approval workflows directly address [[SOX Section 404]]
+  approval workflows directly address [[SOX_Section_404]]
   control objectives over [[ICFR]].
-- Auditors can rely on NetSuite's [[SOC 1 Report]] (SOC 1
+- Auditors can rely on NetSuite's [[SOC_1_Report]] (SOC 1
   Type II) for the design of the service organization's
-  controls, reducing direct [[IT General Controls]] testing.
+  controls, reducing direct [[IT_General_Controls]] testing.
 - Detailed transaction logs and system notes let companies
   support management's assertions with system documentation
-  for the [[External Auditor]].
+  for the [[External_Auditor]].
 - Close-automation partners (BlackLine, FloQast, Trintech
   Cadency/Adra) document reconciliations and journal entries,
   strengthening the financial close controls tested in SOX
@@ -86,31 +86,31 @@ ASC 842/IFRS 16.
 
 ## Best practices recommended
 
-- Define minimal-permission roles and enforce [[Segregation of Duties]] (e.g., separate payables entry from payments); run
+- Define minimal-permission roles and enforce [[Segregation_of_Duties]] (e.g., separate payables entry from payments); run
   periodic role-access reports.
 - Automate approvals with SuiteFlow so every financial
   transaction follows a controlled, time-stamped path; attach
   source documents so reports are audit-ready.
-- Run [[Audit Trail]] reports and saved-search alerts on
+- Run [[Audit_Trail]] reports and saved-search alerts on
   sensitive changes (large journal adjustments, employee
   record changes).
 - Apply change-management discipline: SuiteCloud Development
   Framework, sandbox testing, documented SDLC, and change logs
-  — the classic [[IT General Controls]] change domain.
+  — the classic [[IT_General_Controls]] change domain.
 - Perform periodic control reviews and SOX walkthroughs; use
   Multi-Book, SuiteTax, two-factor authentication, and period
   locking; train staff and document control matrices.
 
 ## Related concepts
 
-- [[Audit Trail]]
-- [[Access Controls]]
-- [[Segregation of Duties]]
-- [[Continuous Controls Monitoring]]
-- [[SOX Section 404]]
+- [[Audit_Trail]]
+- [[Access_Controls]]
+- [[Segregation_of_Duties]]
+- [[Continuous_Controls_Monitoring]]
+- [[SOX_Section_404]]
 - [[ICFR]]
-- [[IT General Controls]]
-- [[SOC 1 Report]]
-- [[Change Management]]
+- [[IT_General_Controls]]
+- [[SOC_1_Report]]
+- [[Change_Management]]
 - [[NetSuite]]
 - [[Oracle]]

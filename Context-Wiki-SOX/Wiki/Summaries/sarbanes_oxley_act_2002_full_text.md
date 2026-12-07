@@ -14,13 +14,13 @@ tags:
 
 ## Overview
 
-The [[Sarbanes-Oxley Act]] of 2002 (Public Law 107-204,
+The [[Sarbanes-Oxley_Act]] of 2002 (Public Law 107-204,
 H.R. 3763, enacted July 30, 2002) is a U.S. federal law
 "to protect investors by improving the accuracy and
 reliability of corporate disclosures made pursuant to the
 securities laws." It responds to major accounting scandals
 by creating the [[PCAOB]], strengthening
-[[External Auditor]] independence, and making CEOs and
+[[External_Auditor]] independence, and making CEOs and
 CFOs personally accountable for financial reports.
 Enforcement authority rests with the [[SEC]]; violations
 are treated like violations of the Securities Exchange Act
@@ -33,18 +33,18 @@ of 1934.
   inspect, investigate, and discipline registered public
   accounting firms and to set auditing standards.
 - Title II — Auditor Independence: bans specified
-  non-audit services, requires [[Audit Committee]]
+  non-audit services, requires [[Audit_Committee]]
   preapproval of services, audit partner rotation, and
   auditor reports to audit committees (Secs. 201-209).
 - Title III — Corporate Responsibility: audit committee
   independence (Sec. 301), officer certification
-  ([[SOX Section 302]]), prohibitions on improper
+  ([[SOX_Section_302]]), prohibitions on improper
   influence on audits (Sec. 303), forfeiture of
   bonuses/profits after restatements ("clawback",
   Sec. 304), and pension blackout trading rules.
 - Title IV — Enhanced Financial Disclosures: off-balance
   sheet disclosures (Sec. 401), management assessment of
-  internal controls ([[SOX Section 404]]), code of ethics
+  internal controls ([[SOX_Section_404]]), code of ethics
   (Sec. 406), audit committee financial expert (Sec. 407),
   real-time disclosure (Sec. 409).
 - Title V — Analyst Conflicts of Interest.
@@ -56,7 +56,7 @@ of 1934.
   securities-fraud criminal penalties (Sec. 807).
 - Title IX — White-Collar Crime Penalty Enhancements,
   including CEO/CFO certification with criminal penalties
-  ([[SOX Section 906]]).
+  ([[SOX_Section_906]]).
 - Title X — Sense of the Senate on CEO signing of
   corporate tax returns.
 - Title XI — Corporate Fraud and Accountability
@@ -67,7 +67,7 @@ of 1934.
 - Issuer: a company with securities registered under the
   Exchange Act or required to file reports with the
   [[SEC]].
-- [[Audit Committee]]: a board committee (or the whole
+- [[Audit_Committee]]: a board committee (or the whole
   board if none exists) overseeing accounting, financial
   reporting, and audits of the issuer.
 - Registered Public Accounting Firm: a public accounting
@@ -77,7 +77,7 @@ of 1934.
 
 ## Section 302 — Corporate responsibility for financial reports
 
-[[SOX Section 302]] (15 U.S.C. 7241) requires the
+[[SOX_Section_302]] (15 U.S.C. 7241) requires the
 principal executive and financial officers to certify in
 each annual or quarterly report that:
 
@@ -86,13 +86,13 @@ each annual or quarterly report that:
   statements fairly present the financial condition and
   results of operations.
 - They are responsible for establishing and maintaining
-  [[Internal Control]], have designed controls so material
+  [[Internal_Control]], have designed controls so material
   information is made known to them, have evaluated control
   effectiveness within 90 days of the report, and have
   presented their conclusions.
-- They disclosed to the [[External Auditor]] and the
-  [[Audit Committee]] all [[Significant Deficiency]]
-  items and any [[Material Weakness]] in internal
+- They disclosed to the [[External_Auditor]] and the
+  [[Audit_Committee]] all [[Significant_Deficiency]]
+  items and any [[Material_Weakness]] in internal
   controls, plus any fraud (material or not) involving
   management or employees with a significant control role.
 - They indicated any significant post-evaluation changes
@@ -103,7 +103,7 @@ certification.
 
 ## Section 404 — Management assessment of internal controls
 
-[[SOX Section 404]] (15 U.S.C. 7262) has two parts:
+[[SOX_Section_404]] (15 U.S.C. 7262) has two parts:
 
 - 404(a): the [[SEC]] must prescribe rules requiring each
   annual report to contain an internal control report that
@@ -112,17 +112,17 @@ certification.
   and procedures for financial reporting ([[ICFR]]), and
   (2) contains management's assessment, as of fiscal
   year-end, of the effectiveness of that structure — the
-  basis of the [[Management Assessment Process]].
+  basis of the [[Management_Assessment_Process]].
 - 404(b): the registered public accounting firm auditing
   the issuer shall attest to, and report on, management's
   assessment, under [[PCAOB]] attestation standards (today
-  [[AS 2201]]); the attestation is not a separate
+  [[AS_2201]]); the attestation is not a separate
   engagement.
 - Section 405 exempts registered investment companies.
 
 ## Section 906 — Criminal certification
 
-[[SOX Section 906]] adds 18 U.S.C. 1350: each periodic
+[[SOX_Section_906]] adds 18 U.S.C. 1350: each periodic
 report with financial statements must be accompanied by a
 written CEO/CFO statement certifying that the report fully
 complies with Exchange Act Sections 13(a)/15(d) and fairly
@@ -135,7 +135,7 @@ violation — up to $5,000,000 and/or 20 years.
 
 - Sec. 301: national exchanges may not list issuers
   without independent audit committees empowered to hire
-  the [[External Auditor]] and handle whistleblower
+  the [[External_Auditor]] and handle whistleblower
   complaints.
 - Sec. 304: CEO/CFO reimbursement of bonuses and stock
   profits after restatements caused by misconduct.
@@ -149,16 +149,16 @@ violation — up to $5,000,000 and/or 20 years.
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]]
-- [[SOX Section 302]]
-- [[SOX Section 404]]
-- [[SOX Section 906]]
+- [[Sarbanes-Oxley_Act]]
+- [[SOX_Section_302]]
+- [[SOX_Section_404]]
+- [[SOX_Section_906]]
 - [[ICFR]]
-- [[Internal Control]]
-- [[Audit Committee]]
-- [[External Auditor]]
+- [[Internal_Control]]
+- [[Audit_Committee]]
+- [[External_Auditor]]
 - [[SEC]]
 - [[PCAOB]]
-- [[Material Weakness]]
-- [[Significant Deficiency]]
-- [[Management Assessment Process]]
+- [[Material_Weakness]]
+- [[Significant_Deficiency]]
+- [[Management_Assessment_Process]]

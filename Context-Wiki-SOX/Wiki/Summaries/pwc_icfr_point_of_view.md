@@ -18,10 +18,10 @@ tags:
 This 2021 [[PwC]] Middle East paper positions [[ICFR]] as
 an essential part of the CFO agenda: ensuring that reported
 financial statement information is accurate and free of
-material misstatement. It traces how [[Internal Control]]
+material misstatement. It traces how [[Internal_Control]]
 and financial reporting disciplines evolved over two
 decades — driven by the Enron collapse (which led to the
-[[Sarbanes-Oxley Act]]), the 2008 global financial crisis,
+[[Sarbanes-Oxley_Act]]), the 2008 global financial crisis,
 oil price volatility, and Middle East corporate failures —
 and presents PwC's maturity landscape and "FOCUSED"
 methodology for extracting value from ICFR programs.
@@ -58,26 +58,26 @@ of Companies. Regional (Middle East) ICFR mandates cited:
 
 - **Regulators:** expect adoption of an internationally
   recognized framework (e.g., the
-  [[COSO Internal Control Framework]]); responsible for
+  [[COSO_Internal_Control_Framework]]); responsible for
   monitoring implementation.
 - **Investors, creditors, shareholders:** expect accurate
   financial reporting; encourage ICFR audit opinions and a
   strong control culture.
-- **Statutory auditors ([[External Auditor]]s):** expect
+- **Statutory auditors ([[External_Auditor]]s):** expect
   management to adopt an ICFR framework; independently
   assess management's ICFR practices.
-- **Board / [[Audit Committee]]:** expect financial
+- **Board / [[Audit_Committee]]:** expect financial
   statements based on an effective ICFR framework; approve
   budgets, policies, and procedures.
 - **Senior management (CEO/CFO):** sign off on the
   organization's conformance with effective ICFR practices
-  (analogous to [[SOX Section 302]] certification).
+  (analogous to [[SOX_Section_302]] certification).
 - **Process owners:** comply with control practices in
   day-to-day operations.
 - **Internal Control team (finance/risk):** lead the ICFR
   mandate; ensure controls are adequately designed and
   operating effectively.
-- **[[Internal Audit]]:** advisory support for effective
+- **[[Internal_Audit]]:** advisory support for effective
   ICFR implementation.
 
 ## ICFR Maturity Landscape
@@ -98,17 +98,17 @@ analytics, value):
    targeted sampling); efficiency focus.
 3. **Level 3 — Value Enhancement:** formalized roles;
    collaborative culture with real-time correction of
-   control failures; [[Continuous Controls Monitoring]]
+   control failures; [[Continuous_Controls_Monitoring]]
    tools for critical controls; value focus on new
    projects and ventures.
 
 ## Survey statistics cited
 
 - PwC 2020 Internal Controls survey: **76%** of respondents
-  perceive [[Internal Control]] as valuable but feel not
+  perceive [[Internal_Control]] as valuable but feel not
   all organizational levels proactively participate; almost
   **60%** lack a specific governance, risk management and
-  compliance system ([[GRC Platform]]) for managing
+  compliance system ([[GRC_Platform]]) for managing
   internal control.
 - PwC 2019 ICFR benchmarking survey: **41%** of companies
   have no scoping process to determine the extent of ICFR
@@ -148,22 +148,22 @@ and frameworks such as [[COSO]] and SOX:
   entities):** group-tailored ICFR framework plus a
   risk-factor data model to classify entities and steer
   effort toward the highest-risk controls — a form of
-  [[Top-Down Risk Assessment]] at group level.
+  [[Top-Down_Risk_Assessment]] at group level.
 
 ## Related concepts
 
 - [[ICFR]]
-- [[Internal Control]]
-- [[Sarbanes-Oxley Act]]
-- [[COSO Internal Control Framework]]
+- [[Internal_Control]]
+- [[Sarbanes-Oxley_Act]]
+- [[COSO_Internal_Control_Framework]]
 - [[COSO]]
 - [[SEC]]
 - [[PCAOB]]
-- [[Audit Committee]]
-- [[External Auditor]]
-- [[Internal Audit]]
-- [[ICFR Maturity Model]]
-- [[Continuous Controls Monitoring]]
-- [[Top-Down Risk Assessment]]
-- [[GRC Platform]]
+- [[Audit_Committee]]
+- [[External_Auditor]]
+- [[Internal_Audit]]
+- [[ICFR_Maturity_Model]]
+- [[Continuous_Controls_Monitoring]]
+- [[Top-Down_Risk_Assessment]]
+- [[GRC_Platform]]
 - [[PwC]]

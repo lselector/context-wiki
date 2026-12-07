@@ -16,45 +16,45 @@ tags:
 ## Overview
 
 This 25-page practice guide from the [[IIA]] (The Institute of
-Internal Auditors, March 2008) extends the [[GAIT Methodology]]
-to the assessment of [[IT General Controls]] (ITGC)
-deficiencies identified during [[SOX Section 404]] assessments
+Internal Auditors, March 2008) extends the [[GAIT_Methodology]]
+to the assessment of [[IT_General_Controls]] (ITGC)
+deficiencies identified during [[SOX_Section_404]] assessments
 of [[ICFR]]. It updates the 2004 "Framework for Evaluating
 Control Exceptions and Deficiencies" for the post-AS 5 world
 (the [[PCAOB]] standard that replaced AS 2) and aligns with the
 top-down, risk-based scoping approach recommended by the
 [[SEC]] and [[PCAOB]]. The guide is intended for management,
-internal auditors, and the [[External Auditor]] alike when
+internal auditors, and the [[External_Auditor]] alike when
 deciding whether an ITGC failure is a mere control deficiency,
-a [[Significant Deficiency]], or a [[Material Weakness]].
+a [[Significant_Deficiency]], or a [[Material_Weakness]].
 
 ## The reliance chain
 
 The core insight is that ITGC deficiencies do not directly
 misstate the financial statements. Their effect travels through
-a "reliance chain," which is the [[Top-Down Risk Assessment]]
+a "reliance chain," which is the [[Top-Down_Risk_Assessment]]
 scoping logic traveled in reverse:
 
 - Individual key ITGCs support ITGC control objectives.
 - ITGC control objectives protect the consistent operation of
-  critical IT functionality — automated [[IT Application Controls]], key reports, calculations, and updates — inside
+  critical IT functionality — automated [[IT_Application_Controls]], key reports, calculations, and updates — inside
   financially significant applications.
 - That critical functionality, together with manual and
-  [[Entity-Level Controls]], prevents or detects material
+  [[Entity-Level_Controls]], prevents or detects material
   misstatements in significant accounts.
 
 An ITGC failure therefore only matters to the extent it
 creates at least a reasonable possibility that a key automated
 control or key report fails undetected, leading to a material
 misstatement. The burden of proof is placed on demonstrating
-why a key control failure is NOT a [[Material Weakness]].
+why a key control failure is NOT a [[Material_Weakness]].
 
 ## Six assessment principles
 
 1. Assessing ITGC deficiencies requires understanding the
    reliance chain between the financial statements and the
    failed ITGC key controls.
-2. A [[Material Weakness]] requires meeting two tests:
+2. A [[Material_Weakness]] requires meeting two tests:
    likelihood (at least a reasonable possibility of error) and
    impact (the potential error would be material).
 3. Because the effect is indirect, the assessment proceeds in
@@ -85,37 +85,37 @@ why a key control failure is NOT a [[Material Weakness]].
    undetected failure of that functionality.
 8. Decide whether, considering business controls, a failure
    could lead to a material misstatement — if yes at every
-   stage, the deficiency is a [[Material Weakness]].
+   stage, the deficiency is a [[Material_Weakness]].
 9. If below material-weakness risk, judge whether it still
-   warrants audit-committee disclosure as a [[Significant Deficiency]].
+   warrants audit-committee disclosure as a [[Significant_Deficiency]].
 10. Perform a "reasonable person" review and confirm
     aggregation of control risk has been considered.
 
 ## SOX relevance
 
 - Provides the standard methodology auditors use to keep ITGC
-  findings (e.g., weak change management or [[Access Controls]] over a financial application) proportionate —
+  findings (e.g., weak change management or [[Access_Controls]] over a financial application) proportionate —
   avoiding automatic escalation of every ITGC exception to a
-  [[Material Weakness]] under the [[Sarbanes-Oxley Act]].
-- Reinforces that [[Internal Control]] evaluation is
+  [[Material_Weakness]] under the [[Sarbanes-Oxley_Act]].
+- Reinforces that [[Internal_Control]] evaluation is
   risk-based: only ITGCs tied through the reliance chain to key
   automated controls and data security matter for [[ICFR]].
 - Explicitly considers unauthorized-change risk to data, and
   the role of compensating business-process controls and
-  [[Segregation of Duties]] in mitigating ITGC failures.
+  [[Segregation_of_Duties]] in mitigating ITGC failures.
 - Includes a glossary of terms and an appendix excerpting the
-  full [[GAIT Methodology]].
+  full [[GAIT_Methodology]].
 
 ## Related concepts
 
-- [[GAIT Methodology]]
-- [[IT General Controls]]
-- [[IT Application Controls]]
-- [[Material Weakness]]
-- [[Significant Deficiency]]
-- [[SOX Section 404]]
+- [[GAIT_Methodology]]
+- [[IT_General_Controls]]
+- [[IT_Application_Controls]]
+- [[Material_Weakness]]
+- [[Significant_Deficiency]]
+- [[SOX_Section_404]]
 - [[ICFR]]
-- [[Top-Down Risk Assessment]]
+- [[Top-Down_Risk_Assessment]]
 - [[IIA]]
 - [[PCAOB]]
 - [[SEC]]

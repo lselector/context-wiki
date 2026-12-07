@@ -17,10 +17,10 @@ tags:
 This official [[SEC]] staff brochure ("Sarbanes-Oxley
 Section 404: A Guide for Small Business — it doesn't have
 to be a chore") explains, in plain language, how smaller
-public companies can comply with [[SOX Section 404]] of
-the [[Sarbanes-Oxley Act]]. Section 404 requires annual
+public companies can comply with [[SOX_Section_404]] of
+the [[Sarbanes-Oxley_Act]]. Section 404 requires annual
 reports to include management's own assessment of
-[[ICFR]] plus an [[External Auditor]] attestation; for
+[[ICFR]] plus an [[External_Auditor]] attestation; for
 most smaller companies the management assessment first
 applied to 2007 annual reports and the auditor attestation
 was postponed to 2008. The brochure distills the SEC's
@@ -31,10 +31,10 @@ mediocre.)
 
 ## Starting point
 
-Maintaining [[Internal Control]] so that financial
+Maintaining [[Internal_Control]] so that financial
 statements are reliable is management's job in companies
 of any size. The SEC has no prescriptive rules on how;
-it points to the [[COSO Internal Control Framework]] —
+it points to the [[COSO_Internal_Control_Framework]] —
 including COSO's "Internal Control Over Financial
 Reporting — Guidance for Smaller Public Companies" (2006)
 and "Internal Control — Integrated Framework" (1992) —
@@ -54,13 +54,13 @@ The certifying officers begin with two questions:
   wrong"): inherent internal/external risk factors, risks
   in authorizing/processing/recording transactions, and
   vulnerability to fraud — a scaled
-  [[Top-Down Risk Assessment]].
+  [[Top-Down_Risk_Assessment]].
 - To match controls to risks, consider: how
-  [[Entity-Level Controls]] relate to financial reporting
+  [[Entity-Level_Controls]] relate to financial reporting
   elements and their precision; whether multiple controls
   address the same risk (pick the most efficient to
   evaluate); and whether a control is automated
-  (how sturdy the relevant [[IT General Controls]] are)
+  (how sturdy the relevant [[IT_General_Controls]] are)
   or manual (risk of human error).
 - Only controls that adequately address financial
   reporting risks need to be identified — not every
@@ -94,9 +94,9 @@ The certifying officers begin with two questions:
 
 - The annual report includes management's assessment of
   overall ICFR effectiveness. If any deficiency — alone or
-  in combination — is a [[Material Weakness]], management
+  in combination — is a [[Material_Weakness]], management
   cannot conclude controls are effective.
-- A [[Material Weakness]] is one or more control
+- A [[Material_Weakness]] is one or more control
   deficiencies creating a reasonable possibility of a
   material misstatement in annual or interim financial
   statements — a misstatement need not have occurred.
@@ -105,9 +105,9 @@ The certifying officers begin with two questions:
 - Material weaknesses must be described in the annual
   report, ideally with an analysis of their impact and
   remediation plans, and communicated to the
-  [[Audit Committee]] and [[External Auditor]] along with
+  [[Audit_Committee]] and [[External_Auditor]] along with
   lesser-but-important deficiencies, defined as a
-  [[Significant Deficiency]] in SEC rules.
+  [[Significant_Deficiency]] in SEC rules.
 
 ## Records and further help
 
@@ -125,16 +125,16 @@ The certifying officers begin with two questions:
 
 ## Related concepts
 
-- [[SOX Section 404]]
+- [[SOX_Section_404]]
 - [[ICFR]]
-- [[Internal Control]]
-- [[Management Assessment Process]]
-- [[Top-Down Risk Assessment]]
-- [[Entity-Level Controls]]
-- [[IT General Controls]]
-- [[Material Weakness]]
-- [[Significant Deficiency]]
-- [[COSO Internal Control Framework]]
+- [[Internal_Control]]
+- [[Management_Assessment_Process]]
+- [[Top-Down_Risk_Assessment]]
+- [[Entity-Level_Controls]]
+- [[IT_General_Controls]]
+- [[Material_Weakness]]
+- [[Significant_Deficiency]]
+- [[COSO_Internal_Control_Framework]]
 - [[SEC]]
-- [[Audit Committee]]
-- [[External Auditor]]
+- [[Audit_Committee]]
+- [[External_Auditor]]

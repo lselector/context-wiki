@@ -23,8 +23,8 @@ time and cost of compliance." It works with SAP applications
 (Finance, Sales and Distribution) and non-SAP systems such as
 [[Oracle]] and JD Edwards, and integrates with SAP Process
 Control and SAP Risk Management. Its capabilities map directly
-to the [[Access Controls]] and [[Segregation of Duties]]
-requirements tested in [[SOX Section 404]] audits of [[ICFR]].
+to the [[Access_Controls]] and [[Segregation_of_Duties]]
+requirements tested in [[SOX_Section_404]] audits of [[ICFR]].
 
 ## Core modules
 
@@ -43,7 +43,7 @@ requirements tested in [[SOX Section 404]] audits of [[ICFR]].
   and mass maintenance.
 - Emergency Access Management (EAM) — controlled "firefighter"
   access for emergencies (see below).
-- Periodic Reviews — recurring [[User Access Review]] and SoD
+- Periodic Reviews — recurring [[User_Access_Review]] and SoD
   review campaigns with workflow, reviewer assignment, and
   history reporting.
 
@@ -61,8 +61,8 @@ requirements tested in [[SOX Section 404]] audits of [[ICFR]].
   critical access rules for sensitive single-function access.
 - Simulation: user-level and role-level "what-if" analysis
   shows the SoD impact of proposed access before it is granted
-  — a preventive [[Internal Control]].
-- Mitigation: where conflicts cannot be removed, [[Compensating Controls|Mitigating Controls]] are assigned to users, roles, profiles, or HR
+  — a preventive [[Internal_Control]].
+- Mitigation: where conflicts cannot be removed, [[Compensating_Controls|Mitigating Controls]] are assigned to users, roles, profiles, or HR
   objects with owners, monitors, and validity periods; alerts
   flag conflicting or critical action execution.
 - Risk analysis is embedded at every entry point: submitting
@@ -77,7 +77,7 @@ requirements tested in [[SOX Section 404]] audits of [[ICFR]].
 - Firefighters log on via an EAM launchpad, must select reason
   codes and describe planned activities, and every session is
   logged; controllers receive logon notifications.
-- Review reports create the [[Audit Trail]] auditors expect:
+- Review reports create the [[Audit_Trail]] auditors expect:
   Consolidated Log Report, Firefighter Log Summary, Reason
   Code and Activity Report, Transaction Log and Session
   Details, Invalid Emergency Access Report, and an SoD
@@ -95,32 +95,32 @@ requirements tested in [[SOX Section 404]] audits of [[ICFR]].
   control and mitigated-object reports.
 - Access request reports: requests with conflicts and
   mitigations, SoD review history, user access review history
-  — evidence packages for [[External Auditor]] testing.
+  — evidence packages for [[External_Auditor]] testing.
 - Role management reports include PFCG change history and
   master-to-derived role relationship reports supporting
-  [[IT General Controls]] change-tracking assertions.
+  [[IT_General_Controls]] change-tracking assertions.
 
 ## Support for SOX 404 compliance
 
 - Preventive SoD checking during provisioning plus detective
-  batch risk analysis together operationalize [[Segregation of Duties]], the most commonly cited access-related source of a
-  [[Material Weakness]].
-- Workflow approvals, provisioning logs, periodic [[User Access Review]] campaigns, and firefighter session logs
+  batch risk analysis together operationalize [[Segregation_of_Duties]], the most commonly cited access-related source of a
+  [[Material_Weakness]].
+- Workflow approvals, provisioning logs, periodic [[User_Access_Review]] campaigns, and firefighter session logs
   provide the documented, re-performable evidence required for
-  [[ICFR]] testing under the [[Sarbanes-Oxley Act]].
+  [[ICFR]] testing under the [[Sarbanes-Oxley_Act]].
 - Ongoing alerting and scheduled background risk-analysis jobs
-  are a form of [[Continuous Controls Monitoring]] over ERP
+  are a form of [[Continuous_Controls_Monitoring]] over ERP
   access.
 
 ## Related concepts
 
-- [[Segregation of Duties]]
-- [[Access Controls]]
-- [[Emergency Access Management]]
-- [[User Access Review]]
-- [[Compensating Controls|Mitigating Controls]]
-- [[Audit Trail]]
-- [[Role-Based Access Control]]
-- [[IT General Controls]]
-- [[SOX Section 404]]
+- [[Segregation_of_Duties]]
+- [[Access_Controls]]
+- [[Emergency_Access_Management]]
+- [[User_Access_Review]]
+- [[Compensating_Controls|Mitigating Controls]]
+- [[Audit_Trail]]
+- [[Role-Based_Access_Control]]
+- [[IT_General_Controls]]
+- [[SOX_Section_404]]
 - [[SAP]]

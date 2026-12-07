@@ -18,15 +18,15 @@ tags:
 This 10-page Houseblend guide examines how to design, restrict,
 and audit roles and permissions in [[NetSuite]] (acquired by
 [[Oracle]] in 2016; 40,000+ customers) to implement robust
-[[Segregation of Duties]]. It notes that SoD is a foundational
-[[Internal Control]] recognized in the [[Sarbanes-Oxley Act]]
+[[Segregation_of_Duties]]. It notes that SoD is a foundational
+[[Internal_Control]] recognized in the [[Sarbanes-Oxley_Act]]
 and [[COSO]] frameworks, and that SoD violations are the most
-common classification of [[Material Weakness]] findings in ERP
+common classification of [[Material_Weakness]] findings in ERP
 audits.
 
 ## NetSuite role and permission architecture
 
-- Role-based [[Access Controls]]: every user is assigned one
+- Role-based [[Access_Controls]]: every user is assigned one
   or more roles; each role is linked to a "center" (UI for a
   business area) and bundles granular permissions grouped by
   type (Transactions, Lists, Reports, Setup).
@@ -36,7 +36,7 @@ audits.
 - Standard roles (Administrator, CFO, etc.) cannot be edited
   and should never be assigned directly — best practice is to
   clone and tailor them, granting only needed privileges
-  ([[Least Privilege]]).
+  ([[Least_Privilege]]).
 - Role restrictions limit data visibility by subsidiary,
   department, or class in OneWorld multi-entity accounts.
 - Only administrators can create or modify roles; the
@@ -56,7 +56,7 @@ audits.
   processing; user-account creation separate from role
   granting.
 - Where full separation is impossible (small teams), use
-  [[Compensating Controls]]: e.g., a CFO's documented weekly
+  [[Compensating_Controls]]: e.g., a CFO's documented weekly
   review of new vendors alongside payments issued, supported
   by a saved search.
 - SuiteFlow approval workflows encode oversight (multi-level
@@ -75,20 +75,20 @@ audits.
   to compliance officers.
 - Login Audit Trail records every sign-in (user, timestamp,
   IP) to detect unauthorized or anomalous access.
-- System Notes provide an automatic [[Audit Trail]] of all
+- System Notes provide an automatic [[Audit_Trail]] of all
   data and configuration changes (old/new values, user, date),
   including changes to roles themselves — essential forensic
   evidence.
-- SuiteAnalytics dashboards and alerts enable [[Continuous Controls Monitoring]] of privilege counts and SoD-like
+- SuiteAnalytics dashboards and alerts enable [[Continuous_Controls_Monitoring]] of privilege counts and SoD-like
   anomalies.
-- Periodic [[User Access Review]] (quarterly/annual) verifies
+- Periodic [[User_Access_Review]] (quarterly/annual) verifies
   role assignments still match job duties and prevents role
   bloat; role changes require logged approvals under formal
-  [[Change Management]].
+  [[Change_Management]].
 
 ## SOX relevance and case examples
 
-- Under [[SOX Section 404]], auditors explicitly test SoD in
+- Under [[SOX_Section_404]], auditors explicitly test SoD in
   financial processes; poorly designed NetSuite roles are a
   frequent audit finding.
 - Case studies: a Baker Tilly client's new NetSuite instance
@@ -101,20 +101,20 @@ audits.
   rule-based SoD engine with scheduled violation queries.
 - Two-factor authentication, IP restrictions, and session
   controls protect SoD boundaries against credential
-  compromise — supporting the broader [[IT General Controls]]
+  compromise — supporting the broader [[IT_General_Controls]]
   security domain relied on for [[ICFR]].
 
 ## Related concepts
 
-- [[Segregation of Duties]]
-- [[Access Controls]]
-- [[Role-Based Access Control]]
-- [[Least Privilege]]
-- [[Compensating Controls]]
-- [[Audit Trail]]
-- [[User Access Review]]
-- [[Change Management]]
-- [[Material Weakness]]
-- [[SOX Section 404]]
+- [[Segregation_of_Duties]]
+- [[Access_Controls]]
+- [[Role-Based_Access_Control]]
+- [[Least_Privilege]]
+- [[Compensating_Controls]]
+- [[Audit_Trail]]
+- [[User_Access_Review]]
+- [[Change_Management]]
+- [[Material_Weakness]]
+- [[SOX_Section_404]]
 - [[COSO]]
 - [[NetSuite]]

@@ -19,10 +19,10 @@ SEC Release Nos. 33-8809 / 34-55928 (final rule, effective August 27,
 2007) is the companion rulemaking to interpretive Release 33-8810. It
 amends Exchange Act Rules 13a-15(c), 15d-15(c), and 12b-2, Rules 1-02
 and 2-02 of Regulation S-X, and Item 308 of Regulations S-B/S-K to make
-[[SOX Section 404]] evaluations by management and audits by the
-[[External Auditor]] more effective and efficient. It was coordinated
+[[SOX_Section_404]] evaluations by management and audits by the
+[[External_Auditor]] more effective and efficient. It was coordinated
 with the [[PCAOB]]'s adoption of Auditing Standard No. 5 (now
-[[AS 2201]]) so that management guidance and auditing standards use the
+[[AS_2201]]) so that management guidance and auditing standards use the
 same key definitions and concepts.
 
 ## Amendment 1 — Evaluation safe harbor (Rules 13a-15(c) / 15d-15(c))
@@ -32,9 +32,9 @@ same key definitions and concepts.
   33-8810) **is one way** to satisfy the annual evaluation requirement.
 - Compliance with the guidance is voluntary; there are many acceptable
   ways to evaluate ICFR, and companies with existing
-  [[Management Assessment Process]] approaches need not change them.
+  [[Management_Assessment_Process]] approaches need not change them.
 - The SEC declined to codify prescriptive criteria, preferring the
-  principles-based [[Top-Down Risk Assessment]] approach while leaving
+  principles-based [[Top-Down_Risk_Assessment]] approach while leaving
   room for alternatives (e.g., approaches integrated with enterprise
   risk management).
 
@@ -49,7 +49,7 @@ same key definitions and concepts.
 - The SEC reasoned that an audit restricted to evaluating what
   management did would not give sufficient assurance for an independent
   opinion, and that a direct opinion is consistent with both Section
-  404(b) and Section 103(a)(2)(A)(iii) of the [[Sarbanes-Oxley Act]]
+  404(b) and Section 103(a)(2)(A)(iii) of the [[Sarbanes-Oxley_Act]]
   (audit-report content: findings, evaluation of the control structure,
   and description of material weaknesses).
 - The auditor still evaluates whether management's Item 308 disclosures
@@ -59,7 +59,7 @@ same key definitions and concepts.
 
 ## Amendment 3 — Definition of Material Weakness (Rule 12b-2 / Rule 1-02)
 
-- The rules now define a [[Material Weakness]] as "a deficiency, or a
+- The rules now define a [[Material_Weakness]] as "a deficiency, or a
   combination of deficiencies, in ICFR such that there is a **reasonable
   possibility** that a material misstatement of the registrant's annual
   or interim financial statements will not be prevented or detected on a
@@ -72,9 +72,9 @@ same key definitions and concepts.
   deficiencies posing a reasonable possibility of material misstatement
   in quarterly reports must be disclosed and preclude an effective-ICFR
   assessment.
-- The definition was aligned with the PCAOB's [[AS 2201]] definition so
+- The definition was aligned with the PCAOB's [[AS_2201]] definition so
   management and auditors use one standard.
-- A definition of [[Significant Deficiency]] was deferred to a separate
+- A definition of [[Significant_Deficiency]] was deferred to a separate
   release seeking additional comment (later adopted as a deficiency less
   severe than a material weakness yet important enough to merit
   attention by those responsible for oversight of financial reporting).
@@ -82,7 +82,7 @@ same key definitions and concepts.
 ## Context and rationale
 
 - Responds to widespread feedback (200+ comment letters) that initial
-  [[SOX Section 404]] implementation costs — particularly under AS 2 —
+  [[SOX_Section_404]] implementation costs — particularly under AS 2 —
   exceeded expectations, especially for smaller companies.
 - Part of a coordinated SEC/PCAOB package: interpretive guidance for
   management (33-8810), rule amendments (33-8809), a request for comment
@@ -91,9 +91,9 @@ same key definitions and concepts.
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]], [[SOX Section 404]]
-- [[ICFR]], [[Internal Control]], [[Management Assessment Process]],
-  [[Top-Down Risk Assessment]]
-- [[Material Weakness]], [[Significant Deficiency]]
-- [[External Auditor]], [[Auditor Attestation Report]]
-- [[SEC]], [[PCAOB]], [[AS 2201]], [[COSO Internal Control Framework]]
+- [[Sarbanes-Oxley_Act]], [[SOX_Section_404]]
+- [[ICFR]], [[Internal_Control]], [[Management_Assessment_Process]],
+  [[Top-Down_Risk_Assessment]]
+- [[Material_Weakness]], [[Significant_Deficiency]]
+- [[External_Auditor]], [[Auditor_Attestation_Report]]
+- [[SEC]], [[PCAOB]], [[AS_2201]], [[COSO_Internal_Control_Framework]]

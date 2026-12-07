@@ -21,13 +21,13 @@ comments to the [[PCAOB]] on Rulemaking Docket 021 — the proposed
 Auditing Standard No. 5, "An Audit of Internal Control Over Financial
 Reporting That Is Integrated with An Audit of Financial Statements," and
 the companion standard on using the work of others. AS 5 replaced the
-costly, prescriptive AS 2 and was later recodified as [[AS 2201]]. The
+costly, prescriptive AS 2 and was later recodified as [[AS_2201]]. The
 letter transmits two responses: from FEI's Committee on Corporate
 Reporting (CCR, chaired by Lawrence J. Salva) and its Small Public
 Company Task Force. CCR strongly supports the shift to a
-principles-based, judgment-driven [[Top-Down Risk Assessment]] approach
+principles-based, judgment-driven [[Top-Down_Risk_Assessment]] approach
 to auditing [[ICFR]], seeing it as the key to restoring the cost/benefit
-balance of [[Sarbanes-Oxley Act]] compliance.
+balance of [[Sarbanes-Oxley_Act]] compliance.
 
 ## Two critical concerns
 
@@ -35,7 +35,7 @@ balance of [[Sarbanes-Oxley Act]] compliance.
    though much improved over AS 2, remained more detailed and
    prescriptive than the [[SEC]]'s proposed interpretive guidance for
    management (Release 33-8810). Misalignment would drive
-   [[External Auditor]]s to a more conservative approach than
+   [[External_Auditor]]s to a more conservative approach than
    management's assessment, forcing companies to keep documenting and
    testing lower-risk controls and incur unnecessary cost.
 2. **PCAOB inspections must change too.** Unless [[PCAOB]] inspection
@@ -52,12 +52,12 @@ balance of [[Sarbanes-Oxley Act]] compliance.
   that operated effectively in prior years and have not changed, and
   benchmarking beyond automated controls; limit walkthroughs to changes.
 - **Increased reliance on company-level controls** — stronger language
-  giving credit for effective [[Entity-Level Controls]] (both direct,
+  giving credit for effective [[Entity-Level_Controls]] (both direct,
   e.g., analytic reviews and budget-to-actual comparisons, and indirect,
   e.g., ethics programs and board oversight) to reduce process-level
   testing; FEI also asked the PCAOB to align its "company-level controls"
   term with the SEC's "entity-level controls."
-- **Remove "interim" financial statements** from the [[Material Weakness]] and [[Significant Deficiency]] definitions, so deficiencies
+- **Remove "interim" financial statements** from the [[Material_Weakness]] and [[Significant_Deficiency]] definitions, so deficiencies
   are evaluated against annual materiality as of year-end, consistent
   with SEC guidance.
 - **Reduce prescriptive provisions** — make walkthroughs a matter of
@@ -65,13 +65,13 @@ balance of [[Sarbanes-Oxley Act]] compliance.
   deficiencies rather than evaluating the severity of each deficiency
   himself; remove prescriptive competence/objectivity factors so
   auditors can rely on qualified line testers, not just
-  [[Internal Audit]].
+  [[Internal_Audit]].
 
 ## Views on IT controls
 
-FEI argued that [[IT General Controls]] had been extensively over-tested
+FEI argued that [[IT_General_Controls]] had been extensively over-tested
 even though an undetected material misstatement from them alone is
-rarely reasonably possible; downstream [[Compensating Controls]]
+rarely reasonably possible; downstream [[Compensating_Controls]]
 (account reconciliations, supervisory reviews, external reporting
 controls) usually mitigate the risk. It recommended focusing on the IT
 control environment at the company level with rotational transaction-
@@ -100,27 +100,27 @@ level testing.
 
 ## Significance
 
-The final AS 5 (adopted June 2007, now [[AS 2201]]) incorporated much of
+The final AS 5 (adopted June 2007, now [[AS_2201]]) incorporated much of
 what preparers like FEI advocated: a top-down, risk-based audit scoped by
-[[Risk Assessment]], reliance on entity-level controls and the work of
+[[Risk_Assessment]], reliance on entity-level controls and the work of
 others, and alignment with the SEC's management guidance — a milestone in
-the post-2004 recalibration of [[SOX Section 404]] compliance economics.
+the post-2004 recalibration of [[SOX_Section_404]] compliance economics.
 
 ## Related concepts
 
-- [[AS 2201]]
-- [[Top-Down Risk Assessment]]
+- [[AS_2201]]
+- [[Top-Down_Risk_Assessment]]
 - [[ICFR]]
-- [[SOX Section 404]]
-- [[Material Weakness]]
-- [[Significant Deficiency]]
-- [[Entity-Level Controls]]
-- [[IT General Controls]]
-- [[Compensating Controls]]
-- [[Internal Audit]]
-- [[External Auditor]]
-- [[Risk Assessment]]
+- [[SOX_Section_404]]
+- [[Material_Weakness]]
+- [[Significant_Deficiency]]
+- [[Entity-Level_Controls]]
+- [[IT_General_Controls]]
+- [[Compensating_Controls]]
+- [[Internal_Audit]]
+- [[External_Auditor]]
+- [[Risk_Assessment]]
 - [[PCAOB]]
 - [[SEC]]
 - [[FEI]]
-- [[Sarbanes-Oxley Act]]
+- [[Sarbanes-Oxley_Act]]

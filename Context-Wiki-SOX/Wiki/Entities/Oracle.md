@@ -13,20 +13,20 @@ Key facts:
 - Oracle Fusion Cloud Risk Management and Compliance (RMC) uses
   embedded AI and 300+ prebuilt algorithms for continuous SoD,
   access, configuration, and transaction monitoring supporting
-  [[ICFR]] and [[SOX Section 404]]; AI agents (Certification
+  [[ICFR]] and [[SOX_Section_404]]; AI agents (Certification
   Advisor, ERP Access Assistant, Assurance Advisor) generate
-  audit-ready rationale for [[User Access Review]] decisions.
+  audit-ready rationale for [[User_Access_Review]] decisions.
 - Advanced Access Controls (AAC) provides
-  [[Continuous Controls Monitoring]] of [[Access Controls]] and
-  [[Segregation of Duties]] with a pre-built library drawing on
+  [[Continuous_Controls_Monitoring]] of [[Access_Controls]] and
+  [[Segregation_of_Duties]] with a pre-built library drawing on
   6,000+ ERP Cloud entitlements, fine-grained full-path scans,
   simulation, and role optimization.
 - Advanced Financial Controls monitors actual transactions —
-  usable as [[Compensating Controls]] for accepted SoD conflicts.
+  usable as [[Compensating_Controls]] for accepted SoD conflicts.
 
 ## Related concepts
-[[Segregation of Duties]], [[Access Controls]],
-[[Continuous Controls Monitoring]], [[User Access Review]],
+[[Segregation_of_Duties]], [[Access_Controls]],
+[[Continuous_Controls_Monitoring]], [[User_Access_Review]],
 [[NetSuite]], [[SAP]]
 
 ## Sources

@@ -7,7 +7,7 @@ tags: [protiviti, consulting, sox, survey]
 
 Protiviti is a global consulting firm known for its long-running
 SOX Compliance Survey series tracking the cost and effort of
-[[SOX Compliance Program]]s.
+[[SOX_Compliance_Program]]s.
 
 Key facts:
 - Its 2024 survey (with [[AuditBoard]]; 1,500+ audit and finance
@@ -16,18 +16,18 @@ Key facts:
   saw scope expand.
 - 78% are not currently using AI in their SOX programs even though
   57% see high or moderate transformative potential — see
-  [[AI in SOX Compliance]].
+  [[AI_in_SOX_Compliance]].
 - 44% cite IT access controls and security as the area with the
-  most deficiencies, often from [[Segregation of Duties]] conflicts
+  most deficiencies, often from [[Segregation_of_Duties]] conflicts
   and gaps in user access reviews — weaknesses in
-  [[IT General Controls]].
+  [[IT_General_Controls]].
 - Presents a four-stage technology maturity model: manual;
-  purpose-built [[GRC Platform]]; data analytics and automated
+  purpose-built [[GRC_Platform]]; data analytics and automated
   controls; AI and automation.
 
 ## Related concepts
-[[SOX Compliance Program]], [[AI in SOX Compliance]],
-[[Continuous Controls Monitoring]], [[GRC Platform]], [[AuditBoard]]
+[[SOX_Compliance_Program]], [[AI_in_SOX_Compliance]],
+[[Continuous_Controls_Monitoring]], [[GRC_Platform]], [[AuditBoard]]
 
 ## Sources
 [[protiviti_2024_sox_compliance_survey]]

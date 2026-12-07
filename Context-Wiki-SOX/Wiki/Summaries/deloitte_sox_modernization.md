@@ -16,25 +16,25 @@ tags:
 
 This 2022 [[Deloitte]] point of view (a one-page brief)
 argues that in the two decades since the
-[[Sarbanes-Oxley Act]] of 2002 was enacted, technology,
+[[Sarbanes-Oxley_Act]] of 2002 was enacted, technology,
 methodology, and business environments have advanced
-significantly, but the [[SOX Compliance Program]] at many
+significantly, but the [[SOX_Compliance_Program]] at many
 companies has not evolved at the same pace. Instead,
 companies have layered on additional controls while
 spending the same or more to achieve compliance, without
 extracting value. Deloitte's message: "It's time to refresh
-and rethink SOX" — the core theme of [[SOX Modernization]].
+and rethink SOX" — the core theme of [[SOX_Modernization]].
 
 ## Levers of SOX transformation
 
 Deloitte identifies three levers for modernizing a
-[[SOX Compliance Program]]:
+[[SOX_Compliance_Program]]:
 
 ### 1. Operating model optimization
 
 - Define the governance structure.
 - Establish a monitoring program aligned with the
-  [[Top-Down Risk Assessment]] (risk assessment).
+  [[Top-Down_Risk_Assessment]] (risk assessment).
 - Drive accountability by defining roles and
   responsibilities.
 - Determine what resources are needed and when.
@@ -56,7 +56,7 @@ Deloitte identifies three levers for modernizing a
 - Automate eligible processes that are highly manual,
   frequent, and defined by standard tasks, so resources
   can be redeployed.
-- Implement a [[GRC Platform]] (governance, risk, and
+- Implement a [[GRC_Platform]] (governance, risk, and
   control tool).
 
 ## Benefits of SOX modernization
@@ -68,7 +68,7 @@ Deloitte identifies three levers for modernizing a
   solutions toward addressing issues at their root cause.
 - **Increased efficiency** — sharper focus on risks and
   key controls using precision testing methods; move away
-  from the "checklist" approach to [[Internal Control]].
+  from the "checklist" approach to [[Internal_Control]].
 - **Reduced total cost of compliance** — create
   shareholder value by redeploying highly skilled
   resources to revenue-driving or operational work.
@@ -87,7 +87,7 @@ Deloitte lists warning signs in three categories:
 ### Insufficient assurance
 
 - Ineffective use of a risk-based approach may expose the
-  company to a [[Material Weakness]].
+  company to a [[Material_Weakness]].
 - Sample-based testing may be inadequate given the
   exponential growth in data volumes.
 
@@ -102,13 +102,13 @@ Deloitte lists warning signs in three categories:
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]]
-- [[SOX Modernization]]
-- [[SOX Compliance Program]]
-- [[Internal Control]]
+- [[Sarbanes-Oxley_Act]]
+- [[SOX_Modernization]]
+- [[SOX_Compliance_Program]]
+- [[Internal_Control]]
 - [[ICFR]]
-- [[Material Weakness]]
-- [[Top-Down Risk Assessment]]
-- [[GRC Platform]]
-- [[Continuous Controls Monitoring]]
+- [[Material_Weakness]]
+- [[Top-Down_Risk_Assessment]]
+- [[GRC_Platform]]
+- [[Continuous_Controls_Monitoring]]
 - [[Deloitte]]

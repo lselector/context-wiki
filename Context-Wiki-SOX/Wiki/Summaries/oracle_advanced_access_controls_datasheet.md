@@ -17,15 +17,15 @@ tags:
 
 This [[Oracle]] datasheet (version 0119) describes Advanced
 Access Controls (AAC) Cloud Service, a module embedded in
-Oracle ERP Cloud that enables [[Continuous Controls Monitoring]] of access policies, potential violations, insider
+Oracle ERP Cloud that enables [[Continuous_Controls_Monitoring]] of access policies, potential violations, insider
 threats, and fraud. AAC automates security analysis to enforce
-[[Segregation of Duties]] and access-policy compliance, and is
+[[Segregation_of_Duties]] and access-policy compliance, and is
 positioned explicitly as a tool for meeting audit requirements
-and mandates such as the [[Sarbanes-Oxley Act]].
+and mandates such as the [[Sarbanes-Oxley_Act]].
 
 ## Key capabilities
 
-- Continuous monitoring of all [[Access Controls]] policies in
+- Continuous monitoring of all [[Access_Controls]] policies in
   Oracle ERP Cloud.
 - Pre-built library of best-practice SoD controls, drawing on
   6,000+ ERP Cloud access entitlements and access points.
@@ -69,20 +69,20 @@ and mandates such as the [[Sarbanes-Oxley Act]].
 ## Support for SOX 404 compliance
 
 - Auditing access privileges provides objective evidence for
-  [[ICFR]] and [[SOX Section 404]] assessments; control
+  [[ICFR]] and [[SOX_Section_404]] assessments; control
   analysis results are documented as verifiable audit evidence.
 - Access certification workflows document SoD analysis results
   and force line-manager review of privileges, reinforcing
-  accountability — a recurring [[External Auditor]] request.
+  accountability — a recurring [[External_Auditor]] request.
 - Integration with Oracle Financial Reporting Compliance Cloud
   links access-analysis results to documented financial
-  reporting risks and [[Internal Control]] frameworks.
+  reporting risks and [[Internal_Control]] frameworks.
 - Fraud prevention by ensuring no user can perform end-to-end
   financial transactions independently addresses the classic
-  SoD assertions tested in [[IT General Controls]] and
-  [[IT Application Controls]] reviews.
+  SoD assertions tested in [[IT_General_Controls]] and
+  [[IT_Application_Controls]] reviews.
 - Continuous, automated detection replaces periodic manual
-  reviews, an example of [[Continuous Controls Monitoring]]
+  reviews, an example of [[Continuous_Controls_Monitoring]]
   reducing audit cost and detecting issues between assessment
   cycles.
 
@@ -97,13 +97,13 @@ and mandates such as the [[Sarbanes-Oxley Act]].
 
 ## Related concepts
 
-- [[Segregation of Duties]]
-- [[Access Controls]]
-- [[Continuous Controls Monitoring]]
-- [[SOX Section 404]]
+- [[Segregation_of_Duties]]
+- [[Access_Controls]]
+- [[Continuous_Controls_Monitoring]]
+- [[SOX_Section_404]]
 - [[ICFR]]
-- [[IT General Controls]]
-- [[Compensating Controls]]
-- [[User Access Review|Access Certification]]
-- [[Role-Based Access Control]]
+- [[IT_General_Controls]]
+- [[Compensating_Controls]]
+- [[User_Access_Review|Access Certification]]
+- [[Role-Based_Access_Control]]
 - [[Oracle]]

@@ -10,7 +10,7 @@ the company's processes into the financial records, combining
 inquiry, observation, inspection of documents, and re-performance.
 
 Key facts:
-- Under [[AS 2201]], walkthroughs are usually the most effective
+- Under [[AS_2201]], walkthroughs are usually the most effective
   way to understand likely sources of misstatement ("what could go
   wrong") and transaction flows, and must be performed by the
   auditor or under direct supervision; they ordinarily suffice to
@@ -27,8 +27,8 @@ Key facts:
   meetings.
 
 ## Related concepts
-[[AS 2201]], [[Top-Down Risk Assessment]], [[Integrated Audit]],
-[[Management Assessment Process]], [[Key Controls]]
+[[AS_2201]], [[Top-Down_Risk_Assessment]], [[Integrated_Audit]],
+[[Management_Assessment_Process]], [[Key_Controls]]
 
 ## Sources
 [[pcaob_as_2201_audit_of_icfr_standard]],

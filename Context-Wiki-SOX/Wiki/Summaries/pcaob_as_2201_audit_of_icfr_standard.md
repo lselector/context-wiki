@@ -15,23 +15,23 @@ tags:
 
 ## Overview
 
-[[AS 2201]] (originally Auditing Standard No. 5, adopted by PCAOB
+[[AS_2201]] (originally Auditing Standard No. 5, adopted by PCAOB
 Release 2007-005A) is the [[PCAOB]] standard applied when an auditor is
 engaged to audit management's assessment of the effectiveness of
 [[ICFR]] integrated with the financial statement audit, as required for
-accelerated filers by [[SOX Section 404]](b) of the
-[[Sarbanes-Oxley Act]]. The auditor's objective is to express an opinion
+accelerated filers by [[SOX_Section_404]](b) of the
+[[Sarbanes-Oxley_Act]]. The auditor's objective is to express an opinion
 on the effectiveness of ICFR; because ICFR cannot be considered
-effective if one or more [[Material Weakness]]es exist, the auditor must
+effective if one or more [[Material_Weakness]]es exist, the auditor must
 obtain sufficient evidence for reasonable assurance about whether
 material weaknesses exist as of the date of management's assessment.
 The auditor must use the same suitable, recognized control framework as
-management (in practice, the [[COSO Internal Control Framework]]).
+management (in practice, the [[COSO_Internal_Control_Framework]]).
 
 ## Audit approach
 
 ### Integration and planning
-- The [[Integrated Audit]] designs control tests to serve both opinions:
+- The [[Integrated_Audit]] designs control tests to serve both opinions:
   the ICFR opinion as of year-end and control-risk assessments for the
   financial statement audit.
 - Planning considers industry and company matters, prior knowledge,
@@ -41,13 +41,13 @@ management (in practice, the [[COSO Internal Control Framework]]).
 - **Risk assessment underlies the entire audit**: more attention where
   material-weakness risk is highest; no need to test controls that,
   even if deficient, present no reasonable possibility of material
-  misstatement. [[Fraud Risk]] and [[Management Override]] controls
+  misstatement. [[Fraud_Risk]] and [[Management_Override]] controls
   (significant unusual transactions, journal entries, related parties,
   estimates, incentive-mitigating controls) must be addressed.
 
 ### Top-down approach
-- The auditor uses a [[Top-Down Risk Assessment]]: begin at the
-  financial statement level, focus on [[Entity-Level Controls]], then
+- The auditor uses a [[Top-Down_Risk_Assessment]]: begin at the
+  financial statement level, focus on [[Entity-Level_Controls]], then
   work down to significant accounts and disclosures and their relevant
   assertions (existence/occurrence, completeness, valuation, rights and
   obligations, presentation and disclosure).
@@ -55,10 +55,10 @@ management (in practice, the [[COSO Internal Control Framework]]).
   controls; monitoring controls that reduce other testing; controls
   precise enough to sufficiently address a risk on their own). The
   auditor **must** evaluate the control environment and the
-  [[Period-End Financial Reporting Process]].
+  [[Period-End_Financial_Reporting_Process]].
 - Understanding likely sources of misstatement ("what could go wrong")
   includes understanding transaction flows and IT's effect on them —
-  [[IT General Controls]] and [[IT Application Controls]] are assessed
+  [[IT_General_Controls]] and [[IT_Application_Controls]] are assessed
   within the top-down approach, not as a separate evaluation.
   [[Walkthrough]]s (inquiry, observation, inspection, re-performance)
   are usually the most effective way to achieve these objectives and
@@ -68,7 +68,7 @@ management (in practice, the [[COSO Internal Control Framework]]).
 - Test **design effectiveness** (walkthroughs ordinarily suffice) and
   **operating effectiveness** (control operates as designed; performer
   has authority and competence). A smaller company with limited
-  [[Segregation of Duties]] may achieve control objectives through
+  [[Segregation_of_Duties]] may achieve control objectives through
   alternative controls, which the auditor evaluates.
 - Evidence needed scales with the risk associated with the control;
   automated controls are generally lower risk when relevant ITGCs are
@@ -83,7 +83,7 @@ management (in practice, the [[COSO Internal Control Framework]]).
 
 - The auditor should evaluate the extent to which to use work performed
   by internal auditors, other company personnel, and third parties
-  working under management or [[Audit Committee]] direction, based on
+  working under management or [[Audit_Committee]] direction, based on
   their **competence and objectivity** (per AS 2605); as control risk
   increases, the auditor must do more of the work personally.
 
@@ -92,14 +92,14 @@ management (in practice, the [[COSO Internal Control Framework]]).
 - Evaluate the severity of each deficiency (individually and in
   combination): reasonable possibility of failure to prevent/detect a
   misstatement, and magnitude of the potential misstatement —
-  considering [[Compensating Controls]] and the "prudent official" test.
-- Indicators of a [[Material Weakness]]: senior-management fraud;
+  considering [[Compensating_Controls]] and the "prudent official" test.
+- Indicators of a [[Material_Weakness]]: senior-management fraud;
   restatement to correct a material misstatement; an auditor-identified
   material misstatement that ICFR would not have detected; ineffective
-  [[Audit Committee]] oversight.
+  [[Audit_Committee]] oversight.
 - All material weaknesses must be communicated in writing to management
   and the audit committee before the report is issued;
-  [[Significant Deficiency]] items to the audit committee; all other
+  [[Significant_Deficiency]] items to the audit committee; all other
   deficiencies to management.
 
 ## Opinions and reporting
@@ -118,14 +118,14 @@ management (in practice, the [[COSO Internal Control Framework]]).
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]], [[SOX Section 404]]
-- [[ICFR]], [[Internal Control]], [[Integrated Audit]],
-  [[Top-Down Risk Assessment]], [[Entity-Level Controls]],
-  [[Period-End Financial Reporting Process]], [[Walkthrough]]
-- [[IT General Controls]], [[IT Application Controls]],
-  [[Segregation of Duties]]
-- [[Material Weakness]], [[Significant Deficiency]],
-  [[Compensating Controls]], [[Fraud Risk]], [[Management Override]]
-- [[PCAOB]], [[SEC]], [[External Auditor]], [[Audit Committee]],
-  [[Internal Audit|Internal Audit Function]], [[COSO Internal Control Framework]],
-  [[AU-C 940]]
+- [[Sarbanes-Oxley_Act]], [[SOX_Section_404]]
+- [[ICFR]], [[Internal_Control]], [[Integrated_Audit]],
+  [[Top-Down_Risk_Assessment]], [[Entity-Level_Controls]],
+  [[Period-End_Financial_Reporting_Process]], [[Walkthrough]]
+- [[IT_General_Controls]], [[IT_Application_Controls]],
+  [[Segregation_of_Duties]]
+- [[Material_Weakness]], [[Significant_Deficiency]],
+  [[Compensating_Controls]], [[Fraud_Risk]], [[Management_Override]]
+- [[PCAOB]], [[SEC]], [[External_Auditor]], [[Audit_Committee]],
+  [[Internal_Audit|Internal Audit Function]], [[COSO_Internal_Control_Framework]],
+  [[AU-C_940]]

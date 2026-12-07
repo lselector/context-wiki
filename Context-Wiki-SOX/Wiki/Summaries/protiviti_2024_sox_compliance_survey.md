@@ -21,12 +21,12 @@ interactive poll of more than **1,500 audit and finance
 executives and professionals** attending a June 2024
 webinar on SOX innovation hosted by Protiviti and
 AuditBoard. More than two decades after the
-[[Sarbanes-Oxley Act]] was created to enhance corporate
+[[Sarbanes-Oxley_Act]] was created to enhance corporate
 governance and restore investor confidence, the report
 finds SOX compliance has become more resource- and
 time-intensive, and argues that analytics, automation, and
 AI are the top opportunities to increase the efficiency and
-effectiveness of the [[SOX Compliance Program]].
+effectiveness of the [[SOX_Compliance_Program]].
 
 ## Key takeaways
 
@@ -53,12 +53,12 @@ effectiveness of the [[SOX Compliance Program]].
   over the last two years (43% unchanged, 5% decreased).
 - Drivers include the [[PCAOB]]'s increasing audit
   standards and enforcement actions, which pressure
-  [[External Auditor]]s — and by extension management — to
+  [[External_Auditor]]s — and by extension management — to
   produce more documentation. PCAOB inspection reports
   cite audits lacking sufficient evidence for controls and
   insufficient procedures over key reports, information
-  produced by the entity ([[Information Produced by the Entity|IPE]]), and
-  [[Management Review Controls]].
+  produced by the entity ([[Information_Produced_by_the_Entity|IPE]]), and
+  [[Management_Review_Controls]].
 - The [[SEC]]'s cybersecurity and climate disclosure rules
   add burden on the design of disclosure controls and
   procedures.
@@ -69,12 +69,12 @@ effectiveness of the [[SOX Compliance Program]].
   reports (25%).
 - Hybrid/remote work and shifts to shared services expose
   organizations to increased fraud risk and
-  [[Segregation of Duties]] challenges.
+  [[Segregation_of_Duties]] challenges.
 - **44%** say IT access controls and security is the area
   with the most challenges or deficiencies — often stemming
-  from [[Segregation of Duties]] conflicts and gaps in
+  from [[Segregation_of_Duties]] conflicts and gaps in
   user access reviews and terminations, i.e. weaknesses in
-  [[IT General Controls]]; ERP implementations and
+  [[IT_General_Controls]]; ERP implementations and
   upgrades introduce further risk.
 - Top approaches to manage costs: moving SOX activities
   in-house (28%), maximizing enabling technologies (35%),
@@ -104,10 +104,10 @@ effectiveness of the [[SOX Compliance Program]].
   tools minimally or in a limited manner (41% minimal/none,
   32% limited, 24% moderate, 3% extensive).
 - Advanced users move toward
-  [[Continuous Controls Monitoring]] and exception testing — e.g., analyzing 100%
+  [[Continuous_Controls_Monitoring]] and exception testing — e.g., analyzing 100%
   of journal entries and focusing on entries outside
   delegation of authority or booked on nonworking days;
-  visualization tools identify [[Segregation of Duties]]
+  visualization tools identify [[Segregation_of_Duties]]
   violations at role and user level and support
   quantification of SoD deficiencies.
 - Only ~13% are confident or very confident in using
@@ -128,7 +128,7 @@ model of increasing program efficiency:
 
 1. **Manual** (MS Office, shared drives) — no real-time
    status, poor end-user experience.
-2. **Purpose-built controls solution** ([[GRC Platform]] /
+2. **Purpose-built controls solution** ([[GRC_Platform]] /
    audit management software) — automated dashboarding and
    reporting, improved control performance.
 3. **Data analytics and automated controls** — declining
@@ -161,21 +161,21 @@ and more effective.
 
 ## Related concepts
 
-- [[Sarbanes-Oxley Act]]
-- [[SOX Compliance Program]]
-- [[Internal Control]]
+- [[Sarbanes-Oxley_Act]]
+- [[SOX_Compliance_Program]]
+- [[Internal_Control]]
 - [[ICFR]]
 - [[PCAOB]]
 - [[SEC]]
-- [[External Auditor]]
-- [[Internal Audit]]
-- [[IT General Controls]]
-- [[Segregation of Duties]]
-- [[Management Review Controls]]
-- [[Information Produced by the Entity|IPE]]
-- [[Continuous Controls Monitoring]]
-- [[GRC Platform]]
-- [[AI in SOX Compliance]]
-- [[Robotic Process Automation]]
+- [[External_Auditor]]
+- [[Internal_Audit]]
+- [[IT_General_Controls]]
+- [[Segregation_of_Duties]]
+- [[Management_Review_Controls]]
+- [[Information_Produced_by_the_Entity|IPE]]
+- [[Continuous_Controls_Monitoring]]
+- [[GRC_Platform]]
+- [[AI_in_SOX_Compliance]]
+- [[Robotic_Process_Automation]]
 - [[Protiviti]]
 - [[AuditBoard]]

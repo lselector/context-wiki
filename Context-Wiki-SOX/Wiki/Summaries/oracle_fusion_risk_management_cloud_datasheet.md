@@ -20,7 +20,7 @@ This [[Oracle]] datasheet (version 4.0, 2026; text recovered
 via OCR from an image-based PDF) describes Oracle Fusion Cloud
 Risk Management and Compliance (RMC), an Oracle Cloud ERP
 module that helps manage cybersecurity risk in Fusion SaaS,
-enforce [[ICFR]], meet [[Sarbanes-Oxley Act]] ([[SOX Section 404]]) compliance requirements, and ensure audit readiness.
+enforce [[ICFR]], meet [[Sarbanes-Oxley_Act]] ([[SOX_Section_404]]) compliance requirements, and ensure audit readiness.
 RMC positions audit as data-driven continuous assurance rather
 than a "check the box" exercise, using embedded AI and 300+
 prebuilt algorithms to monitor millions of transactions,
@@ -28,11 +28,11 @@ configuration changes, and user access events.
 
 ## Included and related modules
 
-- Advanced Access Controls — ensures [[Segregation of Duties]] in role design, provisioning, and ongoing access.
+- Advanced Access Controls — ensures [[Segregation_of_Duties]] in role design, provisioning, and ongoing access.
 - Advanced Financial Controls — monitors actual financial
   transactions for fraud, error, and policy breaches.
 - Financial Reporting Compliance — streamlines internal
-  assessments and [[Internal Control]] certification.
+  assessments and [[Internal_Control]] certification.
 - Advanced HCM Controls (related module) — the equivalent
   monitoring product for HCM user access and activity.
 
@@ -45,11 +45,11 @@ configuration changes, and user access events.
 - Deep SoD analysis with visualization and simulation of
   conflicts, plus monitoring of actual SoD violations in
   transactions (not just potential access).
-- [[Continuous Controls Monitoring]] of sensitive ERP
+- [[Continuous_Controls_Monitoring]] of sensitive ERP
   configurations and critical ERP transactions.
 - Monitoring of IT admin/superuser, business superuser, and
   nonhuman (API/integration) account access and activity,
-  including [[Audit Trail]] monitoring for risky drift.
+  including [[Audit_Trail]] monitoring for risky drift.
 - Library of pre-built algorithms plus an intuitive workbench
   for authoring custom algorithms; 28,000+ business data
   points and reference control frameworks for ICFR and
@@ -59,7 +59,7 @@ configuration changes, and user access events.
 ## AI agents
 
 - Certification Advisor — generates plain-language briefings
-  for each user/role decision in [[User Access Review]] and
+  for each user/role decision in [[User_Access_Review]] and
   certification campaigns (role contents, peer comparison,
   incident history), producing documented rationale and
   stronger audit evidence.
@@ -84,32 +84,32 @@ configuration changes, and user access events.
 ## Support for SOX 404 compliance
 
 - Streamlines assessment and certification of [[ICFR]] for
-  [[SOX Section 404]] assurance and audit readiness, giving
+  [[SOX_Section_404]] assurance and audit readiness, giving
   process owners data-backed confidence when certifying
   controls.
-- Automates [[Access Controls]] enforcement (preventive) and
+- Automates [[Access_Controls]] enforcement (preventive) and
   violation detection (detective) across the access lifecycle
   — role design, provisioning, certification, and usage.
 - Full transaction monitoring supplies evidence about actual
-  control operation, which supports [[External Auditor]]
+  control operation, which supports [[External_Auditor]]
   reliance and reduces manual testing.
 - Native embedding in Oracle Fusion Cloud avoids risky data
   exports and patchwork integrations, keeping the monitoring
-  itself within a controlled [[IT General Controls]]
+  itself within a controlled [[IT_General_Controls]]
   environment.
 - Continuous monitoring/audit of configurations and
-  transactions operationalizes [[Continuous Controls Monitoring]] and helps avoid audit surprises such as a
-  late-discovered [[Material Weakness]].
+  transactions operationalizes [[Continuous_Controls_Monitoring]] and helps avoid audit surprises such as a
+  late-discovered [[Material_Weakness]].
 
 ## Related concepts
 
 - [[ICFR]]
-- [[SOX Section 404]]
-- [[Segregation of Duties]]
-- [[Access Controls]]
-- [[Continuous Controls Monitoring]]
-- [[Audit Trail]]
-- [[User Access Review]]
-- [[User Access Review|Access Certification]]
-- [[Internal Control]]
+- [[SOX_Section_404]]
+- [[Segregation_of_Duties]]
+- [[Access_Controls]]
+- [[Continuous_Controls_Monitoring]]
+- [[Audit_Trail]]
+- [[User_Access_Review]]
+- [[User_Access_Review|Access Certification]]
+- [[Internal_Control]]
 - [[Oracle]]

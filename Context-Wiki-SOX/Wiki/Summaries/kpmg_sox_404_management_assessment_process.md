@@ -16,12 +16,12 @@ tags:
 ## Overview
 
 This [[KPMG]] Advisory guide (2004) answers frequently
-asked questions about the [[Management Assessment Process]]
-required by [[SOX Section 404]] of the
-[[Sarbanes-Oxley Act]]. Written in the first compliance
+asked questions about the [[Management_Assessment_Process]]
+required by [[SOX_Section_404]] of the
+[[Sarbanes-Oxley_Act]]. Written in the first compliance
 wave under [[PCAOB]] Auditing Standard No. 2 (predecessor
-of [[AS 2201]]), it targets management, SOX compliance
-teams, and [[Audit Committee]] members, and organizes
+of [[AS_2201]]), it targets management, SOX compliance
+teams, and [[Audit_Committee]] members, and organizes
 guidance into four phases: planning/scoping, documenting
 and evaluating design and operating effectiveness,
 identifying and correcting deficiencies, and reporting on
@@ -33,14 +33,14 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
 
 - Management must include an internal control report in
   the annual report stating its responsibility for
-  [[Internal Control]] over financial reporting (ICOFR /
+  [[Internal_Control]] over financial reporting (ICOFR /
   [[ICFR]]) and its year-end effectiveness assessment.
 - Management must accept responsibility for ICFR
   effectiveness, evaluate it against suitable criteria
-  (such as the [[COSO Internal Control Framework]]),
+  (such as the [[COSO_Internal_Control_Framework]]),
   support the evaluation with sufficient evidence and
   documentation, and present a written assessment.
-- The [[External Auditor]] attests to and reports on
+- The [[External_Auditor]] attests to and reports on
   management's assessment; if management has not fulfilled
   its responsibilities, the auditor must disclaim an
   opinion.
@@ -66,8 +66,8 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
   behind key processes, control objectives, and relevant
   assertions belong in scope, since IT supports
   initiation, authorization, recording, processing, and
-  reporting of transactions ([[IT General Controls]] and
-  [[IT Application Controls]], including feeder systems).
+  reporting of transactions ([[IT_General_Controls]] and
+  [[IT_Application_Controls]], including feeder systems).
 
 ## Section II — Design and operating effectiveness
 
@@ -75,9 +75,9 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
   generally: controls over transaction
   initiation/authorization/recording/reporting, accounting
   policy selection, antifraud programs, controls other
-  controls depend on (including [[IT General Controls]]),
+  controls depend on (including [[IT_General_Controls]]),
   controls over nonroutine/judgmental transactions, and
-  company-level controls ([[Entity-Level Controls]]) such
+  company-level controls ([[Entity-Level_Controls]]) such
   as tone at the top, the risk assessment process,
   monitoring, and the period-end financial reporting
   process.
@@ -85,7 +85,7 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
   and pick the control point in the process flow that
   best addresses each risk — redundant controls need not
   all be tested.
-- Testing [[Entity-Level Controls]] alone is not
+- Testing [[Entity-Level_Controls]] alone is not
   sufficient to conclude on ICFR effectiveness.
 - Design effectiveness: test via inquiry plus observation
   or inspection, and most effectively by process
@@ -111,7 +111,7 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
 
 ## Section III — Identifying, assessing, and correcting deficiencies
 
-- A [[Material Weakness]] can exist even if no material
+- A [[Material_Weakness]] can exist even if no material
   misstatement occurred — severity depends on the
   potential for misstatement.
 - Remediation: a redesigned control needs enough time in
@@ -119,8 +119,8 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
   sampling policy) to be tested; remediation after
   year-end ordinarily does not cure a deficiency for
   reporting purposes.
-- Multiple [[Significant Deficiency]] items do not
-  automatically aggregate to a [[Material Weakness]], but
+- Multiple [[Significant_Deficiency]] items do not
+  automatically aggregate to a [[Material_Weakness]], but
   must be evaluated individually and in combination
   (same account, common assertion).
 - AS No. 2-era definitions: a significant deficiency is a
@@ -138,27 +138,27 @@ staff Q&As, AS No. 2 thresholds) has since evolved.
 
 Management includes its written assessment of ICFR
 effectiveness as of fiscal year-end in the annual report;
-identified [[Material Weakness]] items preclude an
+identified [[Material_Weakness]] items preclude an
 "effective" conclusion and must be disclosed, and
 significant deficiencies are communicated to the
-[[Audit Committee]] and [[External Auditor]].
+[[Audit_Committee]] and [[External_Auditor]].
 
 ## Related concepts
 
-- [[SOX Section 404]]
-- [[Management Assessment Process]]
+- [[SOX_Section_404]]
+- [[Management_Assessment_Process]]
 - [[ICFR]]
-- [[Internal Control]]
-- [[COSO Internal Control Framework]]
-- [[Entity-Level Controls]]
-- [[IT General Controls]]
-- [[IT Application Controls]]
-- [[Material Weakness]]
-- [[Significant Deficiency]]
-- [[External Auditor]]
-- [[Audit Committee]]
+- [[Internal_Control]]
+- [[COSO_Internal_Control_Framework]]
+- [[Entity-Level_Controls]]
+- [[IT_General_Controls]]
+- [[IT_Application_Controls]]
+- [[Material_Weakness]]
+- [[Significant_Deficiency]]
+- [[External_Auditor]]
+- [[Audit_Committee]]
 - [[KPMG]]
 - [[PCAOB]]
-- [[AS 2201]]
+- [[AS_2201]]
 - [[Walkthrough]]
-- [[Period-End Financial Reporting Process]]
+- [[Period-End_Financial_Reporting_Process]]

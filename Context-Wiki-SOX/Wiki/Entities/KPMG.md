@@ -15,19 +15,19 @@ Key facts:
   testing design and operating effectiveness, correcting
   deficiencies, and reporting — including illustrative minimum
   sample sizes (annual control 1; daily 15-30; recurring manual
-  30-60) for the [[Management Assessment Process]].
+  30-60) for the [[Management_Assessment_Process]].
 - The SOX Health Check (2016 brief) rates [[ICFR]] program maturity
   across seven pillars (strategy, risk assessment,
-  [[Entity-Level Controls]], control selection, testing strategy,
+  [[Entity-Level_Controls]], control selection, testing strategy,
   evaluating results, governance) using a proprietary continuum of
   nearly 150 data points.
 - Its Controls Portfolio Analysis (CPAM) quantifies the
-  [[Total Cost of Control]] and supports
-  [[Controls Rationalization]].
+  [[Total_Cost_of_Control]] and supports
+  [[Controls_Rationalization]].
 
 ## Related concepts
-[[Management Assessment Process]], [[SOX Section 404]], [[ICFR]],
-[[ICFR Maturity Model]], [[Total Cost of Control]]
+[[Management_Assessment_Process]], [[SOX_Section_404]], [[ICFR]],
+[[ICFR_Maturity_Model]], [[Total_Cost_of_Control]]
 
 ## Sources
 [[kpmg_sox_404_management_assessment_process]],
